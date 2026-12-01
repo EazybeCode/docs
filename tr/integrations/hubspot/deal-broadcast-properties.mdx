@@ -1,0 +1,61 @@
+---
+title: "HubSpot anlaşmalarında toplu mesaj özelliklerini kontrol edin"
+description: "Son WhatsApp toplu mesajının sonucunu ve alıcının izin durumunu doğrudan HubSpot anlaşmasında görüntüleyin."
+---
+
+Eazybe'nin altı toplu mesaj özelliğiyle hangi mesajın gönderildiğini, alıcıya ulaşıp ulaşmadığını ve alıcının kayıtlı tercihini görebilirsiniz. Anlaşmadan ayrılmadan sonraki iletişiminizi planlayın.
+
+<Note>
+  Bu özellikler, **anlaşma tabanlı HubSpot iş akışlarının** toplu mesaj güncellemelerini gösterir. Son mesajın sonucunu ve alıcının kayıtlı tercihini görmek için iş akışına kaydedilen anlaşmayı açın.
+</Note>
+
+## Özellikleri bulun
+
+1. HubSpot'ta **CRM → Anlaşmalar (Deals)** bölümünü açın ve iş akışına kaydedilen anlaşmayı seçin.
+2. **Bu anlaşma hakkında (About this deal)** bölümünde **İşlemler (Actions) → Tüm özellikleri görüntüle (View all properties)** seçeneğini açın.
+3. **broadcast** araması yapın. Henüz değeri olmayan alanları da görmek için **Boş özellikleri gizle (Hide blank properties)** seçeneğini işaretlemeyin.
+
+<Frame caption="Altı toplu mesaj özelliği. Çevrilmiş ve açıklama eklenmiş görselde örnek adlar kullanılmıştır. HubSpot özellik adları İngilizce kalabilir.">
+  <img src="/images/hubspot-deal-broadcast-properties/tr-properties.png" alt="HubSpot anlaşmasında iki boş izin alanı, son toplu mesaj zamanı ve adı, boş başarısızlık nedeni ve Okundu durumu; küçük oklar izin ve mesaj durumunu gösterir." />
+</Frame>
+
+## Her özellik ne anlama gelir?
+
+Alanları HubSpot'ta bulabilmeniz için özellik adlarını İngilizce olarak koruyoruz.
+
+| HubSpot özelliği | Gösterdiği bilgi |
+| --- | --- |
+| **Eazybe Last Broadcast Name** | Bu anlaşma için kaydedilen son toplu mesajın veya iş akışı mesajının adı. |
+| **Eazybe Last Broadcast Status** | Kaydedilen son sonuç: **Sent** (gönderildi), **Delivered** (teslim edildi), **Read** (okundu) veya **Failed** (başarısız). |
+| **Eazybe Last Broadcast At** | Mesajın gönderilme zamanı; bu bilgi yoksa mesaj kaydının oluşturulma zamanı. Teslim edilme veya okunma zamanı değildir. |
+| **Eazybe Last Broadcast Failure Reason** | **Failed** sonucu için mevcut başarısızlık nedeni. Başarısız olmayan bir sonuç kaydedildiğinde temizlenir. Nedenin boş olması tek başına başarıyı doğrulamaz. |
+| **Eazybe Broadcast Opt Out** | Son alıcının kayıtlı tercihi: **Opted In** (abone) veya **Opted Out** (abonelikten çıkmış). Boş değer, tercihin bilinmediğini gösterir. |
+| **Eazybe Broadcast Opt Out Updated At** | Alıcının ilgili son izin olayının zamanı. Mesajın gönderilme zamanından ayrıdır. |
+
+## Sonucu yorumlayın
+
+- **Sent:** mesaj gönderildi; teslim edildiği henüz doğrulanmadı.
+- **Delivered:** mesaj alıcıya ulaştı, ancak okunma olayı kaydedilmedi.
+- **Read:** okunma olayı kaydedildi. Bu, yanıt verildiğini veya satış yapıldığını doğrulamaz.
+- **Failed:** yeniden denemeye karar vermeden önce **Eazybe Last Broadcast Failure Reason** alanını kontrol edin.
+- **Opted Out:** başka bir toplu mesaj planlamadan önce alıcının tercihine uyun. Bu alanları açmak veya görünen sütunları değiştirmek kimseyi abone yapmaz.
+
+<Warning>
+  Teslimat ve izin farklıdır. **Delivered** veya **Read**, abonelik iznini kanıtlamaz. Boş izin değeri veya **--**, **Opted In** anlamına gelmez. Görselde mesaj okunmuştur, ancak izin durumu bilinmemektedir.
+</Warning>
+
+## Anlaşma hangi alıcıyı temsil eder?
+
+Alanlar, **iş akışına kaydedilen anlaşmanın son toplu mesajını** ve bu mesajın alıcısını gösterir. İlişkili tüm kişilerin tercihlerini veya sonuçlarını birleştirmez ve kampanyaların tam geçmişini sunmaz.
+
+İş akışındaki daha sonraki bir mesaj başka bir alıcıya gönderilirse alanlar yeni alıcıyı yansıtır. STOP veya START gibi sonraki izin değişiklikleri, teslimat sonucunu değiştirmeden bu alıcının izin alanlarını güncelleyebilir. Önceki alıcının tercihi, yeni alıcının durumunu yorumlamak için kullanılmamalıdır.
+
+## Değerler eksik veya güncel değil mi?
+
+- Aynı kişiye bağlı başka bir anlaşmayı değil, **anlaşma tabanlı iş akışına** kaydedilen anlaşmayı açtığınızdan emin olun.
+- İş akışının yeni bir toplu mesaj sonucu ürettiğini doğrulayın. Bu özellik eski anlaşmaları otomatik olarak doldurmaz.
+- Senkronizasyon için zaman tanıyın ve özellikleri yeniden açın. Teslimat ve izin bilgileri ayrı ayrı güncellenebilir.
+- Bilinmeyen bir tercihle birlikte izin tarihi de boş olabilir. Hesabınızdaki tarihlerin yanında gösterilen saat dilimini kontrol edin; görselde GMT+5:30 örnek olarak kullanılmıştır.
+- Değerler hâlâ eksikse yöneticinizden Eazybe bağlantısını ve anlaşma özelliği izinlerini kontrol etmesini isteyin, ardından Eazybe destek ekibiyle iletişime geçin.
+
+Kampanya sonuçları için [Toplu mesaj analizlerini görüntüleme](/tr/broadcasts/view-analytics) sayfasına bakın.

@@ -408,6 +408,7 @@
                   "en/integrations/hubspot/workflow-troubleshoot",
                   "en/integrations/hubspot/analytics-dashboard",
                   "en/integrations/hubspot/broadcast-reporting",
+                  "en/integrations/hubspot/deal-broadcast-properties",
                   "en/integrations/hubspot/broadcast-timeline",
                   "en/integrations/hubspot/broadcast-opt-out-status",
                   {
@@ -1232,6 +1233,7 @@
                   "es/integrations/hubspot/workflow-troubleshoot",
                   "es/integrations/hubspot/analytics-dashboard",
                   "es/integrations/hubspot/broadcast-reporting",
+                  "es/integrations/hubspot/deal-broadcast-properties",
                   "es/integrations/hubspot/broadcast-timeline",
                   {
                     "group": "Preguntas Frecuentes",
@@ -2036,6 +2038,7 @@
                   "pt/integrations/hubspot/workflow-troubleshoot",
                   "pt/integrations/hubspot/analytics-dashboard",
                   "pt/integrations/hubspot/broadcast-reporting",
+                  "pt/integrations/hubspot/deal-broadcast-properties",
                   "pt/integrations/hubspot/broadcast-timeline",
                   {
                     "group": "Perguntas Frequentes",
@@ -2840,6 +2843,7 @@
                   "tr/integrations/hubspot/workflow-troubleshoot",
                   "tr/integrations/hubspot/analytics-dashboard",
                   "tr/integrations/hubspot/broadcast-reporting",
+                  "tr/integrations/hubspot/deal-broadcast-properties",
                   "tr/integrations/hubspot/broadcast-timeline",
                   {
                     "group": "SSS",

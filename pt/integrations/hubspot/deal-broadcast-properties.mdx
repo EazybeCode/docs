@@ -1,0 +1,61 @@
+---
+title: "Consultar propriedades de transmissão nos negócios do HubSpot"
+description: "Veja o resultado da última transmissão do WhatsApp e o consentimento do destinatário diretamente em um negócio do HubSpot."
+---
+
+As seis propriedades de transmissão do Eazybe mostram qual mensagem foi enviada, se chegou ao destinatário e qual é a preferência registrada dele. Use essas informações para planejar o acompanhamento sem sair do negócio.
+
+<Note>
+  Essas propriedades mostram as atualizações de transmissão dos **workflows do HubSpot baseados em negócios**. Abra o negócio inscrito no workflow para consultar o resultado da última mensagem e a preferência registrada do destinatário.
+</Note>
+
+## Encontre as propriedades
+
+1. No HubSpot, abra **CRM → Negócios (Deals)** e selecione o negócio inscrito no workflow.
+2. Em **Sobre este negócio (About this deal)**, abra **Ações (Actions) → Ver todas as propriedades (View all properties)**.
+3. Pesquise **broadcast**. Deixe **Ocultar propriedades vazias (Hide blank properties)** desmarcado para ver os campos ainda sem valor.
+
+<Frame caption="As seis propriedades de transmissão. Imagem traduzida e anotada com nomes de exemplo. Os nomes das propriedades no HubSpot podem permanecer em inglês.">
+  <img src="/images/hubspot-deal-broadcast-properties/pt-properties.png" alt="Propriedades de um negócio do HubSpot com dois campos de consentimento vazios, data e nome da última transmissão, motivo da falha vazio e status Lido; setas destacam consentimento e status." />
+</Frame>
+
+## O que cada propriedade significa
+
+Mantemos os nomes em inglês para ajudar você a encontrar os campos no HubSpot.
+
+| Propriedade no HubSpot | O que mostra |
+| --- | --- |
+| **Eazybe Last Broadcast Name** | Nome da última transmissão ou mensagem do workflow registrada para este negócio. |
+| **Eazybe Last Broadcast Status** | Último resultado registrado: **Sent** (enviado), **Delivered** (entregue), **Read** (lido) ou **Failed** (falhou). |
+| **Eazybe Last Broadcast At** | Horário de envio da mensagem ou, se indisponível, horário de criação do registro. Não é o horário de entrega ou leitura. |
+| **Eazybe Last Broadcast Failure Reason** | Motivo disponível para um resultado **Failed**. É limpo quando um resultado sem falha é registrado. Um motivo vazio, sozinho, não confirma sucesso. |
+| **Eazybe Broadcast Opt Out** | Preferência registrada do último destinatário: **Opted In** (inscrito) ou **Opted Out** (inscrição cancelada). Um valor vazio significa preferência desconhecida. |
+| **Eazybe Broadcast Opt Out Updated At** | Data e hora do último evento de consentimento relevante do destinatário, separadas do horário de envio da mensagem. |
+
+## Interprete o resultado
+
+- **Sent:** a mensagem foi enviada; a entrega ainda não foi confirmada.
+- **Delivered:** a mensagem chegou ao destinatário, mas a leitura ainda não foi registrada.
+- **Read:** uma leitura foi registrada. Isso não confirma uma resposta ou venda.
+- **Failed:** confira **Eazybe Last Broadcast Failure Reason** antes de decidir se deve tentar novamente.
+- **Opted Out:** respeite a preferência do destinatário antes de planejar outra transmissão. Abrir esses campos ou alterar as colunas visíveis não inscreve ninguém.
+
+<Warning>
+  Entrega e consentimento são diferentes. **Delivered** ou **Read** não comprova uma inscrição. Um consentimento vazio ou **--** não significa **Opted In**. Na imagem, a mensagem foi lida, mas o consentimento é desconhecido.
+</Warning>
+
+## Qual destinatário o negócio representa?
+
+Os campos descrevem a **última mensagem de transmissão do negócio inscrito** e seu destinatário. Não combinam as preferências ou os resultados de todos os contatos associados e não são um histórico completo das campanhas.
+
+Se uma mensagem posterior do workflow for enviada a outra pessoa, os campos passam a refletir o novo destinatário. Alterações posteriores de consentimento, como STOP ou START, podem atualizar os campos de consentimento sem alterar o resultado da entrega. A preferência de um destinatário anterior não deve ser usada para interpretar o status do novo.
+
+## Valores ausentes ou desatualizados?
+
+- Verifique se abriu o negócio inscrito no **workflow baseado em negócios**, e não outro negócio associado ao mesmo contato.
+- Confirme se o workflow produziu um novo resultado de transmissão. Este recurso não preenche automaticamente os negócios antigos.
+- Aguarde a sincronização e reabra as propriedades. Entrega e consentimento podem ser atualizados separadamente.
+- Uma data de consentimento vazia pode acompanhar uma preferência desconhecida. Confira o fuso horário exibido na sua conta; a imagem mostra GMT+5:30 como exemplo.
+- Se os valores continuarem ausentes, peça ao administrador que verifique a conexão do Eazybe e as permissões das propriedades de negócios. Depois, entre em contato com o suporte do Eazybe.
+
+Para resultados por campanha, consulte [Ver análises de transmissão](/pt/broadcasts/view-analytics).

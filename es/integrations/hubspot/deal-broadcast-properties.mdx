@@ -1,0 +1,61 @@
+---
+title: "Consultar las propiedades de difusión en negocios de HubSpot"
+description: "Consulta el resultado de la última difusión de WhatsApp y el consentimiento del destinatario desde un negocio de HubSpot."
+---
+
+Las seis propiedades de difusión de Eazybe te permiten ver qué mensaje se envió, si llegó al destinatario y cuál es su preferencia registrada. Úsalas para planificar el seguimiento sin salir del negocio.
+
+<Note>
+  Estas propiedades muestran las actualizaciones de difusión de los **workflows de HubSpot basados en negocios**. Abre el negocio inscrito en el workflow para consultar el resultado de su último mensaje y la preferencia registrada del destinatario.
+</Note>
+
+## Encuentra las propiedades
+
+1. En HubSpot, abre **CRM → Negocios (Deals)** y selecciona el negocio inscrito en el workflow.
+2. En **Acerca de este negocio (About this deal)**, abre **Acciones (Actions) → Ver todas las propiedades (View all properties)**.
+3. Busca **broadcast**. Deja desmarcada la opción **Ocultar propiedades vacías (Hide blank properties)** para ver también los campos sin valor.
+
+<Frame caption="Las seis propiedades de difusión. Imagen traducida y anotada con nombres de ejemplo. Los nombres de las propiedades en HubSpot pueden seguir en inglés.">
+  <img src="/images/hubspot-deal-broadcast-properties/es-properties.png" alt="Propiedades de un negocio de HubSpot con dos campos de consentimiento vacíos, fecha y nombre de la última difusión, motivo del fallo vacío y estado Leído; flechas señalan el consentimiento y el estado." />
+</Frame>
+
+## Qué significa cada propiedad
+
+Conservamos los nombres en inglés para que puedas localizar los campos en HubSpot.
+
+| Propiedad en HubSpot | Qué indica |
+| --- | --- |
+| **Eazybe Last Broadcast Name** | Nombre de la última difusión o mensaje del workflow registrado para este negocio. |
+| **Eazybe Last Broadcast Status** | Último resultado registrado: **Sent** (enviado), **Delivered** (entregado), **Read** (leído) o **Failed** (fallido). |
+| **Eazybe Last Broadcast At** | Hora de envío del mensaje; si no está disponible, hora de creación de su registro. No es la hora de entrega ni de lectura. |
+| **Eazybe Last Broadcast Failure Reason** | Motivo disponible de un resultado **Failed**. Se borra al registrarse un resultado no fallido. Un motivo vacío por sí solo no confirma el éxito. |
+| **Eazybe Broadcast Opt Out** | Preferencia registrada del último destinatario: **Opted In** (suscrito) u **Opted Out** (dado de baja). Un valor vacío significa que se desconoce la preferencia. |
+| **Eazybe Broadcast Opt Out Updated At** | Fecha y hora del último evento de consentimiento relevante del destinatario, distintas de la hora de envío. |
+
+## Interpreta el resultado
+
+- **Sent:** el mensaje se envió; aún no se ha confirmado la entrega.
+- **Delivered:** el mensaje llegó al destinatario, pero no se ha registrado la lectura.
+- **Read:** se registró la lectura. No confirma una respuesta ni una venta.
+- **Failed:** revisa **Eazybe Last Broadcast Failure Reason** antes de decidir si vuelves a intentarlo.
+- **Opted Out:** respeta la preferencia del destinatario antes de planificar otra difusión. Consultar estos campos o cambiar las columnas visibles no suscribe a nadie.
+
+<Warning>
+  La entrega y el consentimiento son distintos. **Delivered** o **Read** no demuestra una suscripción. Un valor de consentimiento vacío o **--** no significa **Opted In**. En la imagen, el mensaje está leído y el consentimiento es desconocido.
+</Warning>
+
+## ¿A qué destinatario corresponde el negocio?
+
+Los campos describen el **último mensaje de difusión del negocio inscrito** y a su destinatario. No combinan las preferencias ni los resultados de todos los contactos asociados y no constituyen un historial completo de campañas.
+
+Si un mensaje posterior del workflow se dirige a otra persona, los campos pasan a reflejar al nuevo destinatario. Los cambios posteriores de consentimiento, como STOP o START, pueden actualizar sus campos de consentimiento sin cambiar el resultado de entrega. La preferencia de un destinatario anterior no sirve para interpretar el estado del nuevo.
+
+## ¿Faltan valores o están desactualizados?
+
+- Comprueba que abriste el negocio inscrito en el **workflow basado en negocios**, no otro asociado al mismo contacto.
+- Confirma que el workflow produjo un nuevo resultado de difusión. Esta función no rellena automáticamente los negocios históricos.
+- Espera a que se complete la sincronización y vuelve a abrir las propiedades. La entrega y el consentimiento pueden actualizarse por separado.
+- Una fecha de consentimiento vacía puede acompañar a una preferencia desconocida. Revisa la zona horaria de tu cuenta; la imagen muestra GMT+5:30 como ejemplo.
+- Si siguen faltando valores, pide a tu administrador que revise la conexión de Eazybe y los permisos de las propiedades de negocios; después, contacta con el soporte de Eazybe.
+
+Para consultar los resultados de una campaña, visita [Ver estadísticas de difusión](/es/broadcasts/view-analytics).

@@ -1,0 +1,59 @@
+---
+title: "Check Broadcast Properties on HubSpot Deals"
+description: "See the latest WhatsApp broadcast result and recipient consent directly on a HubSpot deal."
+---
+
+Use the six Eazybe broadcast properties on a HubSpot deal to see what was sent, whether it reached the recipient, and their recorded broadcast preference. This helps you plan follow-ups without leaving the deal.
+
+<Note>
+  These properties show broadcast updates from **deal-based HubSpot workflows**. Open the deal enrolled in the workflow to review its latest message result and the recipient’s recorded preference.
+</Note>
+
+## Find the properties
+
+1. In HubSpot, open **CRM → Deals** and select the deal enrolled in your workflow.
+2. In **About this deal**, open **Actions → View all properties**.
+3. Search for **broadcast**. Leave **Hide blank properties** unchecked to see fields that have no value yet.
+
+<Frame caption="The six broadcast properties in All Properties. The annotated image uses example record and workflow names.">
+  <img src="/images/hubspot-deal-broadcast-properties/en-properties.png" alt="HubSpot deal properties showing two blank consent fields, the latest broadcast time and name, a blank failure reason, and Read status, with small arrows highlighting consent and delivery status." />
+</Frame>
+
+## What each property means
+
+| Property | What it tells you |
+| --- | --- |
+| **Eazybe Last Broadcast Name** | The name of the latest broadcast or workflow message recorded for this deal. |
+| **Eazybe Last Broadcast Status** | The latest recorded result: **Sent**, **Delivered**, **Read**, or **Failed**. |
+| **Eazybe Last Broadcast At** | The message's send time, or its record creation time if a send time is unavailable. This is not the time it was delivered or read. |
+| **Eazybe Last Broadcast Failure Reason** | The available reason for a **Failed** result. It clears when a non-failed result is recorded. A blank reason alone does not prove success. |
+| **Eazybe Broadcast Opt Out** | The latest recipient's recorded preference: **Opted In** or **Opted Out**. A blank value means the preference is unknown. |
+| **Eazybe Broadcast Opt Out Updated At** | The time associated with the recipient's latest relevant consent event, separate from the message send time. |
+
+## Read the result and choose your next step
+
+- **Sent:** the message was sent; delivery is not yet confirmed.
+- **Delivered:** the message reached the recipient, but a read event has not been recorded.
+- **Read:** a read event was recorded. This does not confirm a reply or a sale.
+- **Failed:** check **Eazybe Last Broadcast Failure Reason** before deciding whether to try again.
+- **Opted Out:** respect the recipient's preference before planning another broadcast. Opening these fields or changing the columns you display does not subscribe anyone.
+
+<Warning>
+  Delivery and consent are different. **Delivered** or **Read** does not prove opt-in. A blank consent value or **--** does not mean **Opted In**. In the image, the message is **Read** while consent is unknown.
+</Warning>
+
+## Which recipient does the deal represent?
+
+The fields describe the **latest broadcast message for the enrolled deal** and that message's recipient. They do not combine the preferences or results of every associated contact, and they are not a complete campaign history.
+
+If a later deal-workflow message goes to another recipient, the fields follow the new recipient. Subsequent consent changes, such as STOP or START, can update that recipient's consent fields without changing the delivery result. An older recipient's preference must not be used to interpret the new recipient's status.
+
+## Missing or outdated values?
+
+- Check that you opened the deal enrolled in the **deal-based workflow**, not another deal associated with the same contact.
+- Confirm that the workflow has produced a new broadcast result. Historical deals are not automatically backfilled by this feature.
+- Allow time for synchronization and reopen the properties. Delivery and consent updates can arrive separately.
+- A blank consent timestamp can accompany an unknown preference. Check the timezone displayed beside dates in your HubSpot account; the image shows GMT+5:30 as an example.
+- If values remain missing, ask your administrator to check the Eazybe connection and deal-property permissions, then contact Eazybe support.
+
+For campaign-level results, see [View Broadcast Analytics](/en/broadcasts/view-analytics).
