@@ -1,6 +1,6 @@
 # Voice number rental checker
 
-The English billing page uses `snippets/voice-number-pricing.jsx`. It calls the
+The billing pages use `snippets/voice-number-pricing.jsx`. It calls the
 existing Nest backend at `/virtual-numbers/public/pricing/countries` and
 `/virtual-numbers/public/pricing/numbers?country=US&area_code=415`.
 
@@ -41,7 +41,7 @@ never be committed as actual prices or as the production endpoint.
 
 ## Call usage rate checker
 
-The same English billing page also embeds `snippets/voice-usage-pricing.jsx`.
+The same billing pages also embed `snippets/voice-usage-pricing.jsx`.
 It reads number-country eligibility from `/countries`, then requests
 `/usage?from_country=US&to_country=GB` only when **Check rates** is submitted.
 The backend reference is `mk/feat/virtual-number/public-usage-pricing`.
@@ -76,3 +76,7 @@ Changing a route clears its previous result and cancels an in-flight request.
 Currency switching uses the response already loaded and makes no extra request.
 The optional `apiUrl` prop supports local fixtures and staging, as on the rental
 checker. Deploy the usage endpoint before publishing this page.
+
+## Localization
+
+The billing pages support English, Spanish, Portuguese, and Turkish. Both pricing components accept `locale` (`en` by default, `es`, `pt`, or `tr`), with translated controls, accessibility labels, loading/error/empty/stale states, results, and units. Country names use `Intl.DisplayNames`; money and timestamps use locale-aware formatting. Country ISO codes, API routes, currencies, and pricing calculations stay the same. Keep the three translated MDX pages aligned with the English billing page; do not reintroduce fixed rental examples or outgoing SMS support.

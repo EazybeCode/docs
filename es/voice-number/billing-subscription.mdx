@@ -1,39 +1,61 @@
 ---
 title: "Facturación de Voice Number"
-description: "Consulta el alquiler del número y los cargos de llamadas y SMS."
+description: "Consulta las tarifas de llamadas, entiende los cargos y administra tu monedero."
 ---
 
-La facturación de Voice Number tiene dos partes: el alquiler mensual del número y el uso descontado del monedero.
+import { VoiceNumberPricing } from '/snippets/voice-number-pricing.jsx';
+import { VoiceUsagePricing, VoiceUsageCountrySelect } from '/snippets/voice-usage-pricing.jsx';
 
-## Alquiler del número
+Eazybe Voice Number te permite hacer y recibir llamadas y recibir SMS donde esté disponible. Los precios que se muestran aquí son las tarifas de Eazybe para clientes y son independientes del plan de tu espacio de trabajo:
 
-| País | Alquiler mensual |
-| --- | ---: |
-| Estados Unidos | **$6/mes** |
-| Canadá | **$9/mes** |
-| Puerto Rico | **$12/mes** |
+- **Alquiler del número:** un cargo mensual recurrente por tu Voice Number.
+- **Uso:** las llamadas y los SMS entrantes se descuentan de tu monedero.
 
-La pantalla de compra muestra el cargo de compra o configuración, los impuestos aplicables y la fecha de renovación. Consulta tus números en **CALLS → Phone Numbers → Your numbers**.
+## Alquiler mensual del número
 
-## Cobro de llamadas
+- Selecciona un país a continuación para consultar el precio del alquiler. Un rango indica que los números disponibles tienen distintos precios de alquiler.
+- Antes de comprar, revisa el **importe a pagar, los impuestos aplicables y la fecha de renovación** en la pantalla de compra.
 
-Eazybe descuenta el importe final de la llamada del monedero cuando termina. El importe exacto aparece en el historial del monedero y es el total que cobra Eazybe.
+<VoiceNumberPricing locale="es" />
 
-| Moneda del monedero | Importe descontado por Eazybe |
-| --- | --- |
-| USD | El importe final exacto en USD que aparece en la transacción. |
-| INR | El importe final exacto en INR que aparece en la transacción. |
+## Tarifas de llamadas por país
 
-No hay un precio fijo para todas las llamadas. El importe puede variar según el destino, la duración y las funciones de la llamada.
+1. Busca y selecciona el **País de tu Voice Number**.
+2. Selecciona un **País de destino** o marca **Llamar dentro del mismo país** para rellenarlo automáticamente.
+3. Selecciona **Consultar tarifas**. Cambia entre **USD** e **INR** cuando lo necesites.
 
-El monedero debe tener como mínimo **₹100** para INR o **$1** para USD antes de iniciar una llamada. Este mínimo solo permite iniciar la llamada; no es el precio de la llamada.
+<VoiceUsagePricing locale="es" />
 
-## Cobro de SMS
+## Cómo se calculan los cargos de llamadas
 
-Los SMS entrantes y salientes, incluidos los códigos de verificación, se descuentan del monedero. El importe exacto aparece en **Settings → Billing → Wallet history**.
+- **Salientes:** las tarifas dependen del país de tu número y del destino.
+- **Entrantes:** se aplican las tarifas del país de tu Voice Number.
+- **Cargo final:** se descuenta cuando termina la llamada y se procesa la facturación. Incluye los tramos de llamada del agente y del cliente, y depende de la duración facturada y de los detalles de la llamada.
+- **India:** los Voice Numbers de India solo pueden llamar a India.
 
-## Consultar cargos
+<Note>
+El consultor muestra tarifas iniciales sin impuestos. El **Historial del monedero (Wallet history)** muestra el importe final cobrado en la moneda de tu monedero. Una tarifa no disponible no significa que el uso sea gratuito.
+</Note>
 
-- **Settings → Billing → Wallet history**: consulta los débitos y créditos.
-- **CALLS → Call History**: consulta las llamadas.
-- **CALLS → Phone Numbers → Your numbers**: consulta el alquiler y la renovación.
+## Saldo y recargas del monedero
+
+- Para iniciar una llamada, mantén al menos **₹100 en un monedero INR** o **$1 en un monedero USD**.
+- Este es el saldo mínimo requerido, no el precio de una llamada. El alquiler del número se cobra por separado.
+
+Para añadir créditos:
+
+1. Abre **Configuración → Facturación → Créditos (Settings → Billing → Credits)**.
+2. Elige un importe en **Añadir créditos (Add credits)** y completa el pago.
+3. Consulta el **Historial del monedero (Wallet history)** para confirmar la recarga.
+
+## Cargos de SMS
+
+- Los **SMS entrantes** se cobran por segmento de mensaje, donde estén disponibles. Consulta la tarifa en el consultor anterior.
+- Los mensajes largos pueden ocupar varios segmentos, que se facturan por separado.
+- Los **SMS salientes** no están disponibles actualmente.
+
+## Dónde consultar tus cargos
+
+- **Descuentos y recargas del monedero:** Configuración → Facturación → Historial del monedero (Settings → Billing → Wallet history).
+- **Llamadas individuales:** Llamadas → Historial de llamadas (CALLS → Call History).
+- **Alquiler y renovación del número:** Llamadas → Números de teléfono → Tus números (CALLS → Phone Numbers → Your numbers).

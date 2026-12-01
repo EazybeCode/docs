@@ -1,39 +1,61 @@
 ---
 title: "Voice Number faturalandırması"
-description: "Numara kiralama ve arama/SMS ücretlerini öğrenin."
+description: "Arama tarifelerini kontrol edin, ücretleri öğrenin ve cüzdanınızı yönetin."
 ---
 
-Voice Number faturalandırması iki bölümden oluşur: numaranın aylık kirası ve cüzdandan düşülen kullanım ücretleri.
+import { VoiceNumberPricing } from '/snippets/voice-number-pricing.jsx';
+import { VoiceUsagePricing, VoiceUsageCountrySelect } from '/snippets/voice-usage-pricing.jsx';
 
-## Numara kirası
+Eazybe Voice Number ile arama yapabilir, arama alabilir ve desteklenen yerlerde SMS alabilirsiniz. Burada gösterilen fiyatlar, çalışma alanı planınızdan ayrı olan Eazybe müşteri tarifeleridir:
 
-| Ülke | Aylık kira |
-| --- | ---: |
-| Amerika Birleşik Devletleri | **aylık $6** |
-| Kanada | **aylık $9** |
-| Porto Riko | **aylık $12** |
+- **Numara kirası:** Voice Number için her ay tekrarlanan ücret.
+- **Kullanım:** aramalar ve gelen SMS ücretleri cüzdanınızdan düşülür.
 
-Satın alma ekranı satın alma veya kurulum ücretini, geçerli vergileri ve yenileme tarihini gösterir. Numaralarınızı **CALLS → Phone Numbers → Your numbers** bölümünden inceleyin.
+## Aylık numara kirası
 
-## Arama ücretlendirmesi
+- Kira fiyatlarını görmek için aşağıdan bir ülke seçin. Fiyat aralığı, mevcut numaraların farklı kira ücretleri olduğunu gösterir.
+- Satın almadan önce satın alma ekranındaki **ödenecek tutarı, geçerli vergileri ve yenileme tarihini** inceleyin.
 
-Eazybe, görüşme sona erdiğinde nihai arama tutarını cüzdanınızdan düşer. Kesin tutar cüzdan geçmişinde görünür ve Eazybe tarafından tahsil edilen toplam tutardır.
+<VoiceNumberPricing locale="tr" />
 
-| Cüzdan para birimi | Eazybe tarafından düşülen tutar |
-| --- | --- |
-| USD | İşlemde gösterilen kesin USD tutarı. |
-| INR | İşlemde gösterilen kesin INR tutarı. |
+## Ülkeye göre arama tarifeleri
 
-Tüm aramalar için sabit bir fiyat yoktur. Tutar hedefe, görüşme süresine ve görüşme özelliklerine göre değişebilir.
+1. **Voice Number ülkesi** alanında numaranızın ülkesini arayın ve seçin.
+2. Bir **Hedef ülke** seçin veya otomatik doldurmak için **Aynı ülke içinde ara** seçeneğini işaretleyin.
+3. **Tarifeleri kontrol et** seçeneğine tıklayın. Gerektiğinde **USD** ile **INR** arasında geçiş yapın.
 
-Arama başlatmadan önce cüzdanda INR için en az **₹100**, USD için **$1** bulunmalıdır. Bu yalnızca aramayı başlatma koşuludur; aramanın fiyatı değildir.
+<VoiceUsagePricing locale="tr" />
 
-## SMS ücretlendirmesi
+## Arama ücretleri nasıl hesaplanır?
 
-Doğrulama kodları dahil gelen ve giden SMS ücretleri cüzdandan düşülür. Kesin tutarı **Settings → Billing → Wallet history** bölümünde görebilirsiniz.
+- **Giden aramalar:** tarifeler numaranızın ülkesine ve hedef ülkeye bağlıdır.
+- **Gelen aramalar:** Voice Number ülkenizin tarifeleri geçerlidir.
+- **Nihai ücret:** arama bittikten ve faturalandırma işlendikten sonra düşülür. Hem temsilci hem de müşteri arama bağlantılarını kapsar; faturalandırılan süreye ve arama ayrıntılarına bağlıdır.
+- **Hindistan:** Hindistan Voice Number numaraları yalnızca Hindistan'ı arayabilir.
 
-## Ücretleri inceleme
+<Note>
+Sorgulama aracı vergiler hariç başlangıç tarifelerini gösterir. **Cüzdan geçmişi (Wallet history)**, cüzdanınızın para biriminde tahsil edilen nihai tutarı gösterir. Bir tarifenin mevcut olmaması, kullanımın ücretsiz olduğu anlamına gelmez.
+</Note>
 
-- **Settings → Billing → Wallet history**: cüzdan giriş ve çıkışlarını inceleyin.
-- **CALLS → Call History**: aramaları inceleyin.
-- **CALLS → Phone Numbers → Your numbers**: kira ve yenileme bilgilerini inceleyin.
+## Cüzdan bakiyesi ve yükleme
+
+- Arama başlatmak için **INR cüzdanında en az ₹100** veya **USD cüzdanında en az $1** bulundurun.
+- Bu, gerekli minimum bakiyedir; bir aramanın fiyatı değildir. Numara kirası ayrıca ücretlendirilir.
+
+Kredi eklemek için:
+
+1. **Ayarlar → Faturalandırma → Krediler (Settings → Billing → Credits)** bölümünü açın.
+2. **Kredi ekle (Add credits)** altında bir tutar seçin ve ödemeyi tamamlayın.
+3. Yüklemenin onaylandığını **Cüzdan geçmişi (Wallet history)** bölümünden kontrol edin.
+
+## SMS ücretleri
+
+- Desteklenen yerlerde **gelen SMS**, mesaj segmenti başına ücretlendirilir. Tarifeyi yukarıdaki araçtan kontrol edin.
+- Uzun mesajlar birden fazla segment kullanabilir ve her segment ayrı ücretlendirilir.
+- **Giden SMS** şu anda sunulmamaktadır.
+
+## Ücretlerinizi nereden kontrol edebilirsiniz?
+
+- **Cüzdan kesintileri ve yüklemeler:** Ayarlar → Faturalandırma → Cüzdan geçmişi (Settings → Billing → Wallet history).
+- **Tek tek aramalar:** Aramalar → Arama geçmişi (CALLS → Call History).
+- **Numara kirası ve yenileme:** Aramalar → Telefon numaraları → Numaralarınız (CALLS → Phone Numbers → Your numbers).

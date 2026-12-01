@@ -1,39 +1,61 @@
 ---
 title: "Faturamento do Voice Number"
-description: "Entenda o aluguel do número e as cobranças de chamadas e SMS."
+description: "Consulte as tarifas de chamadas, entenda as cobranças e gerencie sua carteira."
 ---
 
-O faturamento do Voice Number tem duas partes: o aluguel mensal do número e o uso descontado da carteira.
+import { VoiceNumberPricing } from '/snippets/voice-number-pricing.jsx';
+import { VoiceUsagePricing, VoiceUsageCountrySelect } from '/snippets/voice-usage-pricing.jsx';
 
-## Aluguel do número
+O Eazybe Voice Number permite fazer e receber chamadas e receber SMS onde houver suporte. Os preços mostrados aqui são as tarifas do Eazybe para clientes, separadas do plano do seu espaço de trabalho:
 
-| País | Aluguel mensal |
-| --- | ---: |
-| Estados Unidos | **$6/mês** |
-| Canadá | **$9/mês** |
-| Porto Rico | **$12/mês** |
+- **Aluguel do número:** uma cobrança mensal recorrente pelo seu Voice Number.
+- **Uso:** as chamadas e os SMS recebidos são descontados da sua carteira.
 
-A tela de compra mostra a taxa de compra ou configuração, os impostos aplicáveis e a data de renovação. Consulte seus números em **CALLS → Phone Numbers → Your numbers**.
+## Aluguel mensal do número
 
-## Cobrança de chamadas
+- Escolha um país abaixo para consultar os preços de aluguel. Uma faixa de preços indica que os números disponíveis têm aluguéis diferentes.
+- Antes de comprar, confira o **valor a pagar, os impostos aplicáveis e a data de renovação** na tela de compra.
 
-A Eazybe desconta o valor final da chamada da carteira quando ela termina. O valor exato aparece no histórico da carteira e é o total cobrado pela Eazybe.
+<VoiceNumberPricing locale="pt" />
 
-| Moeda da carteira | Valor descontado pela Eazybe |
-| --- | --- |
-| USD | O valor final exato em USD exibido na transação. |
-| INR | O valor final exato em INR exibido na transação. |
+## Tarifas de chamadas por país
 
-Não existe um preço fixo para todas as chamadas. O valor pode variar conforme o destino, a duração e os recursos da chamada.
+1. Pesquise e selecione o **País do seu Voice Number**.
+2. Selecione um **País de destino** ou marque **Ligar dentro do mesmo país** para preenchê-lo automaticamente.
+3. Selecione **Consultar tarifas**. Alterne entre **USD** e **INR** conforme necessário.
 
-A carteira deve ter pelo menos **₹100** para INR ou **$1** para USD antes de iniciar uma chamada. Esse mínimo apenas permite iniciar a chamada; não é o preço da chamada.
+<VoiceUsagePricing locale="pt" />
 
-## Cobrança de SMS
+## Como funcionam as cobranças de chamadas
 
-SMS recebidos e enviados, incluindo códigos de verificação, são descontados da carteira. O valor exato aparece em **Settings → Billing → Wallet history**.
+- **Realizadas:** as tarifas dependem do país do seu número e do destino.
+- **Recebidas:** aplicam-se as tarifas do país do seu Voice Number.
+- **Cobrança final:** o valor é descontado após o fim da chamada e o processamento do faturamento. Inclui os trechos de chamada do agente e do cliente e depende da duração faturada e dos detalhes da chamada.
+- **Índia:** Voice Numbers da Índia só podem ligar para a Índia.
 
-## Consultar cobranças
+<Note>
+O consultor mostra tarifas iniciais sem impostos. O **Histórico da carteira (Wallet history)** mostra o valor final cobrado na moeda da sua carteira. Uma tarifa indisponível não significa uso gratuito.
+</Note>
 
-- **Settings → Billing → Wallet history**: consulte débitos e créditos.
-- **CALLS → Call History**: consulte as chamadas.
-- **CALLS → Phone Numbers → Your numbers**: consulte aluguel e renovação.
+## Saldo e recarga da carteira
+
+- Para iniciar uma chamada, mantenha pelo menos **₹100 em uma carteira INR** ou **$1 em uma carteira USD**.
+- Esse é o saldo mínimo exigido, não o preço de uma chamada. O aluguel do número é cobrado separadamente.
+
+Para adicionar créditos:
+
+1. Abra **Configurações → Faturamento → Créditos (Settings → Billing → Credits)**.
+2. Escolha um valor em **Adicionar créditos (Add credits)** e conclua o pagamento.
+3. Consulte o **Histórico da carteira (Wallet history)** para confirmar a recarga.
+
+## Cobranças de SMS
+
+- **SMS recebidos** são cobrados por segmento de mensagem, onde houver suporte. Confira a tarifa no consultor acima.
+- Mensagens longas podem usar vários segmentos, cada um cobrado separadamente.
+- **SMS enviados** não estão disponíveis no momento.
+
+## Onde consultar suas cobranças
+
+- **Descontos e recargas da carteira:** Configurações → Faturamento → Histórico da carteira (Settings → Billing → Wallet history).
+- **Chamadas individuais:** Chamadas → Histórico de chamadas (CALLS → Call History).
+- **Aluguel e renovação do número:** Chamadas → Números de telefone → Seus números (CALLS → Phone Numbers → Your numbers).
