@@ -318,7 +318,13 @@
                 "pages": [
                   "settings/team-management",
                   "settings/roles-permissions",
-                  "settings/sla-alerts"
+                  {
+                    "group": "Notifications & Alerts",
+                    "pages": [
+                      "settings/sla-alerts",
+                      "settings/sla-alerts-team-inbox"
+                    ]
+                  }
                 ]
               },
               {

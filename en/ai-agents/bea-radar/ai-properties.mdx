@@ -11,6 +11,14 @@ Both kinds behave the same once they exist. They are filled on every relevant ch
   **Requirements:** the **Admin** role is needed to add, rename, or delete properties and their options. Employees can change a property's **value** on a chat, but not the property itself.
 </Note>
 
+## Find Your AI Properties
+
+Click **AI properties** in the left sidebar. The page lists every property with its type (**Dropdown** or **Text**), its values, and how many contacts it is **Filled on**. Click the pencil next to a property to edit it.
+
+![AI properties page with + Add property, the refresh schedule and the AI analysis switch](/images/ai-properties-page.png)
+
+The bar at the top shows how often AI refreshes your properties, for example **Dropdowns refresh every 5 min · Text every 4 hours**, and has the **AI analysis** switch.
+
 ## Property Types
 
 Every property is one of two types.
@@ -20,14 +28,24 @@ Every property is one of two types.
 | **Text/Number** | A free-form value, such as a budget figure or a destination |
 | **Dropdown** | A value chosen from a fixed list of options you define, such as *Hot*, *Warm*, *Cold* |
 
-## AI update costs
+## How Often AI Updates Properties
 
-Each time AI refreshes properties for a contact or group, the charge depends on the property type and your wallet currency.
+AI doesn't fill properties instantly. It reads new messages on a schedule. To change the schedule, click **Change** in the bar at the top of the **AI properties** page, pick an interval for each property type, and click **Done**.
 
-| Property type | USD | INR |
-| --- | ---: | ---: |
-| Text and number | 0.01 | 0.93 |
-| Dropdown | 0.001 | 0.093 |
+![How often AI updates them panel with interval choices and prices per contact](/images/ai-properties-refresh.png)
+
+| Property type | Interval choices | Price per contact each time |
+| --- | --- | ---: |
+| **Dropdown properties** | 5 min, 30 min, 1 h, 2 h | ₹0.093 (USD 0.001) |
+| **Text and number properties** | 30 min, 1 h, 2 h, 4 h, 8 h, 24 h | ₹0.93 (USD 0.01) |
+
+Contacts with no new messages are skipped and not charged. A shorter interval keeps properties fresher but charges more often for busy chats.
+
+The same panel sets the **Language** AI writes values in. It is detected from your chats.
+
+<Note>
+The **AI analysis** switch turns property filling on or off for your workspace. When it is off, AI doesn't read chats or fill anything, and nothing is charged.
+</Note>
 
 ## Auto-Created Properties
 
@@ -56,18 +74,19 @@ Nothing is configured to start this. The set is learned from your chats and buil
 
 ## Adding a Property
 
-Add a property when you want a specific field captured that has not been created for you. The same dialog is reachable from the AI Properties panel on a chat and from **Team Inbox → Settings** using **+ Add Property**.
+Add a property when you want a specific field captured that has not been created for you.
 
 <Steps>
-  <Step title="Click 'Add AI Properties'">
-    Click on the **"Add AI Properties"** button at the top of the AI Properties panel.
-
-    ![Add AI Properties button at the top of the AI Properties panel](/images/bea-radar-7-add-property-button.png)
+  <Step title="Click + Add property">
+    On the **AI properties** page, click **+ Add property** at the top right. The same dialog also opens from the AI Properties panel on a chat.
   </Step>
   <Step title="Define the Property">
-    Enter the **Property name**, choose the **Property type**, either Text/Number or Dropdown, and then write a short description of the property. The description is what the AI reads to decide what to capture, so state exactly what the field represents.
+    Enter the **Property name**, choose the **Property type** (**Text/Number** or **Dropdown**), and write a **Description** of up to 120 characters. The description is what the AI reads to decide what to capture, so state exactly what the field represents. The dialog shows how often the property refreshes and its price per contact.
 
-    ![Add property dialog with name, type and description fields](/images/bea-radar-8.png)
+    ![Add property dialog with name, type, description and refresh price](/images/ai-properties-add.png)
+  </Step>
+  <Step title="Click + Add property">
+    Click **+ Add property** in the dialog to create it.
   </Step>
 </Steps>
 
@@ -123,6 +142,10 @@ Properties can also be managed outside an individual chat, from the Team Inbox s
   </Step>
 </Steps>
 
+## Use Properties in Alerts
+
+Dropdown properties can trigger alerts. For example, alert your team when a chat has **Client Issues is Issue reported** for 30 minutes. An alert notices a change only at the next refresh, so pick a dropdown interval that fits your alert timers. See [Set Up Alerts](/settings/sla-alerts).
+
 ## Behaviour to Be Aware Of
 
 - **A new property fills going forward.** After you add a property, it is filled on relevant chats from that point on.
@@ -133,6 +156,9 @@ Properties can also be managed outside an individual chat, from the Team Inbox s
 ## Related
 
 <CardGroup cols={2}>
+  <Card title="Set Up Alerts" icon="bell" href="/settings/sla-alerts">
+    Get alerted when a property stays in a value too long
+  </Card>
   <Card title="AI Filters" icon="filter" href="/en/ai-agents/bea-radar/ai-filters">
     Filter the inbox by any of these properties
   </Card>

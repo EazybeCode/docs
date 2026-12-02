@@ -1,0 +1,68 @@
+---
+title: "View Alerts in Team Inbox"
+description: "See live breach counts for every alert rule under Over SLA in Team Inbox, filter to the chats breaching a rule, and learn what clears a breach."
+---
+
+Once your [alert rules](/settings/sla-alerts) are running, Team Inbox shows which conversations are breaching them right now. Use it to jump straight to the chats that need a reply.
+
+## Find Over SLA in Team Inbox
+
+
+Once alert rules are active and conversations start breaching them, you can see the results in Team Inbox.
+
+1. Open **Team Inbox** from the left sidebar.
+2. In the folders panel on the left, scroll to the bottom and find the **Over SLA** section. If the folders panel is collapsed, expand it first.
+3. Each active rule appears with a **live count** of how many conversations are currently breaching it.
+4. Click on a rule name to **filter the chat list** — only conversations matching that rule are shown.
+
+![Team Inbox showing Over SLA section with rule names and breach counts](/images/sla-team-inbox.png)
+
+*The Over SLA section in Team Inbox shows a live count for each rule. Click a rule to filter the chat list to the conversations breaching it.*
+
+## What Clears a Breach?
+
+| Rule type | What clears it |
+|---|---|
+| **Unanswered chat** | Any team member replies to the conversation. The breach clears immediately. Additional customer messages do **not** restart the timer. |
+| **AI property** | The property value changes to something that no longer matches the rule condition. For example, if the rule watches "Conversation State is Waiting on Client" and the state changes to "Active", the breach clears. |
+
+> [!NOTE]
+> A single conversation can breach multiple rules at the same time. For example, a chat can appear under both "Unanswered 15 min" and "Waiting on Client" if both conditions are true. The breach counts in Team Inbox and reports count rule matches, not unique conversations.
+
+<Note>
+If **Over SLA** says **SLA is off**, turn on the **Alerts** switch on **Settings → Notifications & alerts**. If it says **No SLA rules configured**, add a rule first. See [Set Up Alerts](/settings/sla-alerts).
+</Note>
+
+## Tips
+
+- **Review the Over SLA section daily** — make it part of your morning routine to check Team Inbox → Over SLA for any overnight breaches.
+- **Click a rule, reply, and watch the count drop** — counts update on the next check, so a cleared chat leaves the list shortly after your reply.
+
+## Troubleshooting
+
+**Alerts toggle is on but no rules appear in Team Inbox**
+
+Make sure you have at least one rule created and toggled on. Click Save changes and refresh Team Inbox. Rules may take a few minutes to start appearing after being saved.
+
+**Rule count is 0 even though chats should match**
+
+For AI property rules, the property value must match exactly. Open a conversation you expect to breach, check its AI properties panel, and confirm the value matches your rule condition. Also check if the property has been refreshed recently — dropdown properties update on the schedule set on the AI properties page.
+
+**A conversation cleared but still shows in Over SLA**
+
+The Over SLA counts update on the next check cycle, not instantly. After replying to a conversation, the count should drop on the next evaluation. If it persists, the conversation may still match another condition on the same rule.
+
+**One conversation appears under multiple rules**
+
+This is expected. A conversation can match more than one rule at the same time. The total counts in reports are rule matches, not unique conversations. For example, a chat that is both "Unanswered 15 min" and "Conversation State is Waiting on Client" appears under both rules.
+
+## Related
+
+<CardGroup cols={2}>
+  <Card title="Set Up Alerts" icon="bell" href="/settings/sla-alerts">
+    Create rules and choose where reports go
+  </Card>
+  <Card title="AI Properties" icon="sparkles" href="/en/ai-agents/bea-radar/ai-properties">
+    The fields AI property alerts watch
+  </Card>
+</CardGroup>
