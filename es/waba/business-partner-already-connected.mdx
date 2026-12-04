@@ -1,54 +1,62 @@
 ---
 title: "Socio comercial ya conectado"
-description: "Resuelve el error de Embedded Signup que indica que tu número ya está conectado a un socio comercial."
+description: "Resuelve el error de Embedded Signup que indica que tu número ya está conectado a un socio comercial cuando WhatsApp Business no muestra ningún socio conectado."
 ---
 
 Usa esta guía cuando Embedded Signup para WhatsApp Coexistence indique que tu número de teléfono ya está conectado a un socio comercial. Primero comprueba dónde aparece la conexión y sigue los pasos de solución solo si ninguno de los dos lugares muestra un socio.
 
 ## Comprueba dónde está conectado el socio
 
-<Info>
 Cuando veas este error, comprueba estas ubicaciones en orden:
 
-1. En la aplicación WhatsApp Business, abre **Ajustes > Herramientas para la empresa > Plataforma de WhatsApp Business**.
+1. En la aplicación WhatsApp Business, abre **Ajustes > Cuenta > Plataforma de WhatsApp Business**.
 2. Si aparece un socio conectado, toca **Desconectar** y vuelve a intentar Embedded Signup.
 3. Si no aparece ningún socio, abre tu cartera comercial de Meta en [business.facebook.com](https://business.facebook.com) y comprueba el número en **Ajustes > Socios**.
 4. Si allí aparece un socio, elimínalo y vuelve a intentar Embedded Signup.
 5. Si ninguna ubicación muestra un socio, continúa con [Resolver el problema](#resolver-el-problema).
 
 Para otros errores de registro, consulta [Solución de problemas de registro](/es/waba/signup-troubleshooting).
-</Info>
 
-## Resolver el problema
+Si no aparece ningún socio en ninguna de las dos ubicaciones, contacta con el equipo de soporte de Eazybe antes de continuar con **Resolver el problema**. El equipo puede confirmar si es necesario restablecer la conexión de tu número.
+
+<Warning>
+Los pasos de **Resolver el problema** restablecen el estado de conexión del número y hacen que se comporte como un número nuevo. Los datos existentes de WhatsApp Business, incluidas las plantillas de mensajes anteriores, podrían eliminarse y no ser recuperables. Continúa solo después de contactar con el soporte de Eazybe y comprender estas consecuencias.
+</Warning>
 
 <Warning>
 Completa todos los pasos, en orden, en el teléfono que tiene el número de WhatsApp Business. Si omites la copia de seguridad del paso 1, perderás tus chats al desinstalar la aplicación.
 </Warning>
 
+## Resolver el problema
+
 <Steps>
   <Step title="Haz una copia de seguridad de tus chats">
     Abre **WhatsApp Business** y ve a **Ajustes > Chats > Copia de seguridad**. Inicia la copia y espera a que termine.
 
-    <Note>En Android se guarda en Google Drive y en iPhone en iCloud. La copia terminó cuando aparece una hora reciente en la última copia. Lo que no esté incluido no se recuperará al reinstalar.</Note>
+    <Note>En Android, la copia se guarda en Google Drive; en iPhone, en iCloud. La copia de seguridad estará completa cuando la pantalla muestre una fecha y hora recientes en la última copia. Todo lo que no esté incluido en esa copia no se recuperará al reinstalar la aplicación.</Note>
   </Step>
   <Step title="Desinstala WhatsApp Business">
     Desinstala la aplicación WhatsApp Business del teléfono.
 
-    <Warning>No elimines tu cuenta de WhatsApp Business desde **Cuenta**. Elimina solo la aplicación.</Warning>
+    <Warning>No elimines tu cuenta de WhatsApp Business desde los ajustes de **Cuenta** de la aplicación. Eliminar la cuenta borra el historial del número en Meta y puede hacer que debas esperar un tiempo antes de volver a usarlo. Desinstala solo la aplicación.</Warning>
   </Step>
   <Step title="Instala WhatsApp normal">
-    Instala **WhatsApp**, no WhatsApp Business. Inicia sesión con el mismo número y verifica el código. Envía mensajes a 2 o 3 contactos y espera sus respuestas.
+    Instala **WhatsApp**, no WhatsApp Business. Inicia sesión con el **mismo número de teléfono** que usas en WhatsApp Business y verifícalo con el código que te envíe WhatsApp. Envía mensajes a 2 o 3 contactos y espera sus respuestas.
 
-    <Note>Deben ser conversaciones reales de ida y vuelta. Los mensajes a ti mismo o sin respuesta no ayudan.</Note>
+    <Note>Deben ser conversaciones reales con personas que te respondan. Los mensajes que te envíes a ti mismo o que no reciban respuesta no ayudan. Esta actividad permite que Meta reconozca el número como una cuenta auténtica y activa.</Note>
   </Step>
   <Step title="Desinstala WhatsApp normal">
     Después de intercambiar mensajes con esos contactos, desinstala WhatsApp. Elimina solo la aplicación; no elimines la cuenta.
   </Step>
   <Step title="Vuelve a instalar WhatsApp Business">
-    Instala **WhatsApp Business** e inicia sesión con el mismo número. Cuando se ofrezca restaurar el historial, restaura la copia del paso 1. Envía mensajes a 2 o 3 contactos y recibe sus respuestas.
+    Instala **WhatsApp Business** e inicia sesión con el mismo número. Cuando se ofrezca restaurar el historial, restaura la copia del paso 1. Envía mensajes a 2 o 3 contactos y espera sus respuestas, como hiciste en el paso 3.
   </Step>
   <Step title="Vuelve a intentar Embedded Signup">
     Regresa a Eazybe e inicia Embedded Signup para el mismo número. El mensaje sobre el socio comercial conectado ya no debería aparecer.
+
+    <Tip>
+    Si necesitas repasar las pantallas del proceso de conexión, consulta [Incorporación a Coex/API](/es/waba/onboarding-to-coex-api).
+    </Tip>
   </Step>
 </Steps>
 
