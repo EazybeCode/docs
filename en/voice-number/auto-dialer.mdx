@@ -1,49 +1,29 @@
 ---
 title: "Auto Dialer"
-description: "Import a contact list and call each contact in order with a controlled time gap."
+description: "Call saved queue contacts one at a time, with a pause between conversations."
 ---
 
-Auto Dialer calls a reviewed list one contact at a time from your selected voice number. You can upload a CSV or Excel file, choose the delay between calls, and monitor each result.
+Auto Dialer helps you work through a saved contact queue without entering each number yourself. Review the [requirements and queue setup](/en/voice-number/dialer) first.
 
-<Warning>Uploading a list does not start calls. Calls begin only after you click **Start auto dialer**.</Warning>
+## Start a session
 
-<Steps>
-  <Step title="Open Auto Dialer">
-    Open **Auto Dialer** under **CALLS**. The page shows **Upload list**, **Review contacts**, and **Start calling**.
+1. Open **Marketing → Dialer → Auto Dialer**.
+2. Select a saved queue, or use **Create queue** to upload contacts. Opening a queue does not start calls.
+3. Review the contacts that **can be called now** and those **waiting for working hours**. Use **Change queue** if you chose the wrong list.
+4. Choose **Calling from** and set **Time gap between calls**. Enter a whole number: **0–60 seconds** or **0–59 minutes**.
+5. Click **Start auto dialer**. The first eligible contact is called immediately. After a completed call, the gap counts down before the next eligible contact is called.
 
-    ![Auto Dialer upload screen](/images/voice-number/auto-dialer-upload.jpg)
-  </Step>
-  <Step title="Upload your contact file">
-    In **Contact list**, click **Choose file** and select a `.csv`, `.xlsx`, or `.xls` file. Each sheet can contain up to 1,000 contacts plus a header, and the file must be smaller than 5 MB.
+![Auto Dialer review with blue arrows highlighting outgoing number, time gap and start button](/images/voice-number/call-dialer/en-auto.png)
 
-    Use separate columns for **Name**, **Country Code**, and **Phone Number**. A phone number may include its country code instead, such as `+14155550101`.
+<Note>Only eligible contacts are selected. Previously attempted, skipped and Do not call contacts are excluded until appropriately restored. Contacts outside working hours, or with an unknown time zone, are not called automatically.</Note>
 
-    ![Auto Dialer contact upload screen with CSV and Excel sample download buttons](/images/voice-number/auto-dialer-upload.jpg)
+## Pause, resume or stop
 
-    <Tip>Use **Download CSV sample** to download a CSV template, or **Download Excel sample** to download an XLS/XLSX template. Add your contacts to either sample file, save it, and upload the completed file before starting the Auto Dialer.</Tip>
-  </Step>
-  <Step title="Review and correct the contacts">
-    Review the contact table before calling. Eazybe detects the phone, name, and country-code columns. Use **Adjust import settings** if the detected columns are incorrect. You can also choose a sheet, change **Phone column**, **Name column**, or **Country code column**, and set **First row contains column names (e.g. Name, Phone)**.
+- During a call, use **Mute**, **Keypad** and **End call** as in [Dialer](/en/voice-number/manual-dialer).
+- Choose **Pause after this call** to finish the current conversation without starting the next one.
+- During the countdown, **Pause** stops the countdown; **Stop** ends the session and leaves remaining contacts in the queue.
+- Choose **Resume auto dialer** when you are ready to continue a paused session, or **Stop** to finish it.
 
-    Contacts with invalid numbers are listed in an amber warning and will not be called. Correct those rows and upload the file again.
-  </Step>
-  <Step title="Set the calling session">
-    Under **Calling session**, choose **Call from** and select the voice number that will place the calls. Set **Time between calls** as a whole number and choose **Seconds** or **Minutes**. The first call starts immediately; the delay applies between subsequent calls.
+<Info>If a contact does not answer or a call fails, Auto Dialer pauses. Read the message, fix any connection problem, and choose **Resume auto dialer** to move to the next eligible contact. It does not repeatedly retry the unanswered number.</Info>
 
-    ![Auto Dialer time-gap selector](/images/voice-number/auto-dialer-gap.jpg)
-  </Step>
-  <Step title="Start and control the session">
-    Click **Start auto dialer**. Contacts are called in list order. The table shows **Calling**, **On call**, **Done**, and each outcome.
-
-    While the session is running, the **Calling session** panel shows **SESSION IN PROGRESS**, the current contact, the phone number, and the **Dialling...** status. The current contact is marked **Calling** in the contact table. Use **Pause**, **Stop**, **Skip call**, or **Mute** to control the active call.
-
-    ![Auto Dialer session in progress showing the current contact and call controls](/images/voice-number/auto-dialer-in-progress.png)
-
-    - **Pause** lets the current call finish and holds the session.
-    - **Stop** ends the current call and keeps the remaining queue.
-    - **Skip call** ends the current call and moves to the next contact.
-    - **Resume** continues a paused session.
-
-    Keep the page open and use a headset. Calls require an active voice number, browser phone, eligible subscription, and wallet balance.
-  </Step>
-</Steps>
+Keep the page open while the session runs. When no eligible contacts remain, review the queue and working hours before starting again. Use **Call history** to review each contact's results; restore a contact deliberately if you need another attempt.

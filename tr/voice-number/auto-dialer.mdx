@@ -1,45 +1,31 @@
 ---
-title: "Otomatik arama"
-description: "Kişi listesini içe aktarın ve belirlenen aralıklarla kişileri sırayla arayın."
+title: "Otomatik çevirici"
+description: "Kuyruktaki kişileri aralarına bekleme süresi koyarak tek tek arayın."
 ---
 
-Auto Dialer, seçtiğiniz sesli numaradan incelenmiş listedeki kişileri tek tek arar. CSV veya Excel dosyası yükleyebilir, aramalar arasındaki süreyi seçebilir ve sonuçları izleyebilirsiniz.
+**Auto Dialer (Otomatik çevirici)** her numarayı girmenize gerek kalmadan kayıtlı bir kuyruğu arar. Önce [gereksinimleri ve kuyruk oluşturmayı](/tr/voice-number/dialer) inceleyin.
 
-<Warning>Liste yüklemek aramaları başlatmaz. Aramalar yalnızca **Start auto dialer** düğmesine bastığınızda başlar.</Warning>
+## Oturum başlatma
 
-<Steps>
-  <Step title="Auto Dialer’ı açma">
-    **CALLS** altında **Auto Dialer** bölümünü açın. Sayfada **Upload list**, **Review contacts** ve **Start calling** adımları görünür.
+1. **Marketing → Dialer → Auto Dialer** bölümünü açın.
+2. Bir kuyruk seçin veya **Create queue** ile kişi yükleyin. Kuyruğu açmak aramaları başlatmaz.
+3. Şimdi aranabilecek kişileri ve çalışma saatini bekleyenleri kontrol edin. Gerekirse **Change queue (Kuyruğu değiştir)** seçeneğini kullanın.
+4. **Calling from (Arayan numara)** ile **Time gap between calls (Aramalar arası süre)** ayarlarını seçin. **0–60 saniye** veya **0–59 dakika** arasında tam sayı girin.
+5. **Start auto dialer (Otomatik çeviriciyi başlat)** düğmesine basın. İlk uygun kişi hemen aranır. Tamamlanan görüşmenin ardından sonraki uygun kişi için geri sayım başlar.
 
-    ![Auto Dialer upload screen](/images/voice-number/auto-dialer-upload.jpg)
-  </Step>
-  <Step title="Kişi dosyasını yükleme">
-    **Contact list** bölümünde **Choose file** düğmesine tıklayın ve `.csv`, `.xlsx` veya `.xls` dosyası seçin. Her sayfada başlık satırına ek olarak en fazla 1.000 kişi bulunabilir ve dosya 5 MB’tan küçük olmalıdır. **Name**, **Country Code** ve **Phone Number** için ayrı sütunlar kullanın. Telefon numarası ülke kodunu içerebilir; örneğin `+14155550101`.
+![Arayan numara, bekleme süresi ve başlatma düğmesi mavi oklarla gösteriliyor](/images/voice-number/call-dialer/tr-auto.png)
 
-    ![Auto Dialer contact upload screen with CSV and Excel sample download buttons](/images/voice-number/auto-dialer-upload.jpg)
+<Note>Ekran görüntüleri bu kılavuz için Türkçeye çevrilmiş, kişisel bilgiler gizlenmiştir. Bu görseller uygulamada Türkçe arayüz bulunduğu anlamına gelmez; denetimlerin İngilizce adları metinde de verilmiştir.</Note>
 
-    <Tip>CSV şablonu indirmek için **Download CSV sample**, XLS/XLSX şablonu indirmek için **Download Excel sample** seçeneğini kullanın. Kişilerinizi ekleyin, dosyayı kaydedin ve Auto Dialer’ı başlatmadan önce yükleyin.</Tip>
-  </Step>
-  <Step title="Kişileri inceleme ve düzeltme">
-    Aramadan önce kişi tablosunu inceleyin. Eazybe telefon, ad ve ülke kodu sütunlarını algılar. Algılama yanlışsa **Adjust import settings** kullanın. Ayrıca sayfa seçebilir, **Phone column**, **Name column** veya **Country code column** alanlarını değiştirebilir ve **First row contains column names (e.g. Name, Phone)** seçeneğini ayarlayabilirsiniz. Geçersiz numaralar sarı uyarıda gösterilir ve aranmaz. Bu satırları düzeltip dosyayı yeniden yükleyin.
-  </Step>
-  <Step title="Arama oturumunu ayarlama">
-    **Calling session** altında **Call from** seçeneğini açın ve aramaları yapacak sesli numarayı seçin. **Time between calls** alanına tam sayı girin ve **Seconds** veya **Minutes** seçin. İlk arama hemen başlar; aralık sonraki aramalar arasında uygulanır.
+<Note>Daha önce denenmiş, atlanmış veya Arama yapma olarak işaretlenmiş kişiler, uygun şekilde geri yüklenene kadar dışarıda bırakılır. Saat dışında kalan veya saat dilimi bilinmeyen kişiler otomatik aranmaz.</Note>
 
-    ![Auto Dialer time-gap selector](/images/voice-number/auto-dialer-gap.jpg)
-  </Step>
-  <Step title="Oturumu başlatma ve kontrol etme">
-    **Start auto dialer** düğmesine tıklayın. Kişiler listedeki sırayla aranır. Tabloda **Calling**, **On call**, **Done** ve sonuçlar görünür.
+## Duraklatma, sürdürme ve durdurma
 
-    Oturum çalışırken **Calling session** panelinde **SESSION IN PROGRESS**, mevcut kişi, telefon numarası ve **Dialling...** durumu görünür. Mevcut kişi tabloda **Calling** olarak işaretlenir. Etkin aramayı **Pause**, **Stop**, **Skip call** veya **Mute** ile kontrol edin.
+- Görüşmede mikrofon, tuş takımı ve bitirme denetimleri [Çevirici](/tr/voice-number/manual-dialer) ile aynıdır.
+- **Pause after this call (Bu aramadan sonra duraklat)** mevcut görüşmenin bitmesine izin verir, sonraki aramayı başlatmaz.
+- Geri sayımda **Pause (Duraklat)** beklemeyi keser; **Stop (Durdur)** oturumu bitirir ve kalan kişileri kuyrukta tutar.
+- Devam etmek için **Resume auto dialer (Otomatik çeviriciyi sürdür)**, bitirmek için **Stop** kullanın.
 
-    ![Auto Dialer session in progress showing the current contact and call controls](/images/voice-number/auto-dialer-in-progress.png)
+<Info>Kişi yanıtlamaz veya arama başarısız olursa otomatik çevirici duraklar. Mesajı okuyun, bağlantı sorununu giderin ve sıradaki uygun kişiye geçmek için sürdürün. Aynı yanıtsız numarayı sürekli tekrar aramaz.</Info>
 
-    - **Pause** mevcut aramanın bitmesini bekler ve oturumu duraklatır.
-    - **Stop** mevcut aramayı bitirir ve kalan kuyruğu korur.
-    - **Skip call** mevcut aramayı bitirir ve sonraki kişiye geçer.
-    - **Resume** duraklatılmış oturumu sürdürür.
-
-    Sayfayı açık tutun ve kulaklık kullanın. Aramalar için etkin sesli numara, tarayıcı telefonu, uygun abonelik ve cüzdan bakiyesi gerekir.
-  </Step>
-</Steps>
+Oturum boyunca sayfayı açık tutun. Uygun kişi kalmadığında kuyruğu ve saatleri kontrol edin. Sonuçları **Call history** üzerinden inceleyin; yeni bir deneme istiyorsanız ilgili kişiyi bilinçli olarak geri yükleyin.

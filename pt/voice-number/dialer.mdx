@@ -1,95 +1,54 @@
 ---
-title: "Discador"
-description: "Ligue para um cliente pelo seu número de voz, use os controles e resolva problemas comuns."
+title: "Discador de chamadas"
+description: "Escolha Discador, Discador automático ou Chamadas simultâneas e gerencie filas de contatos."
 ---
 
-Use o **Dialer** para ligar para uma pessoa por vez pelo seu número de voz da Eazybe. Fale e ouça pelo navegador usando o microfone e os alto-falantes ou um fone.
+Abra **Marketing → Dialer (Discador)** no Eazybe e escolha como deseja ligar.
 
-## Antes de ligar
+| Modo | Quando usar | Como funciona |
+| --- | --- | --- |
+| [Discador](/pt/voice-number/manual-dialer) | Uma conversa | Digite um número ou selecione um contato e inicie a chamada. |
+| [Discador automático](/pt/voice-number/auto-dialer) | Percorrer uma lista | Ligue para os contatos disponíveis, um por vez, com um intervalo entre chamadas. |
+| [Chamadas simultâneas](/pt/voice-number/burst-calling) | Encontrar alguém disponível | Ligue para até cinco contatos ao mesmo tempo e fale com o primeiro que atender. |
 
-- Tu organización necesita un número de voz activo y una suscripción que incluya chamadas.
-- Tu número de voz debe estar disponible para ti. Si no aparece, pide al administrador que revise su estado y tus permisos.
-- El teléfono del navegador debe estar conectado en la ventana que utilizas. Permite el micrófono cuando Eazybe lo solicite y comprueba los auriculares.
-- Tu organización necesita saldo suficiente en el carteira para iniciar una chamada.
+![Modos de chamada, número de origem e destinatário destacados com setas azuis](/images/voice-number/call-dialer/pt-dialer.png)
 
-<Warning>Las chamadas se cobran al carteira de tu organización cuando terminan. Al hacer clic en **Call** realizas una chamada real al número introducido.</Warning>
+<Note>As capturas foram traduzidas para este guia e os dados pessoais estão ocultos. Os nomes dos controles podem variar conforme o idioma do aplicativo; o texto também inclui os nomes em inglês.</Note>
 
-## Fazer uma chamada
+## Antes de começar
 
-<Steps>
-  <Step title="Abrir el marcador">
-    En la barra lateral de Eazybe, abre **Dialer** dentro de **CALLS**. Se abre la ventana **Dialer** con la descripción **Call from your business number**.
+Você precisa de um número de voz ativo disponível para você, um plano com chamadas, saldo na carteira e o telefone do navegador conectado. Permita o microfone e use um headset. **Calling from (Ligar de)** é o número da sua empresa, não o número do cliente.
 
-    ![Ventana del marcador](/images/voice-number/dialer-open.jpg)
+<Note>Abrir ou salvar uma fila não liga para ninguém. **Call**, **Start auto dialer** e **Start burst** iniciam chamadas reais, cobradas da carteira da organização.</Note>
 
-    <Note>Se aparecer **Browser phone is offline**, conecta el teléfono del navegador antes de continuar. Consulta la solución de problemas.</Note>
-  </Step>
-  <Step title="Elegir tu número de voz">
-    Abre **Call from** y selecciona el número de voz para la chamada saliente. Si tiene un nombre, aparece junto al número. Verifique la selección antes de cada chamada.
+## Criar uma fila de contatos
 
-    ![Lista Call from con números de voz](/images/voice-number/dialer-call-from.jpg)
+1. Clique em **Create queue (Criar fila)** e informe um nome.
+2. Escolha **Personal (Pessoal)**, **Team shared (Compartilhada com a equipe)** ou **Organization shared (Compartilhada com a organização)**. Se escolher equipe, selecione-a. Filas pessoais só ficam visíveis para quem as criou.
+3. Baixe **Sample CSV** ou **Sample XLSX**, preencha os contatos e selecione o arquivo. São aceitos CSV, XLS e XLSX de até **5 MB**, com até **10.000 contatos por fila**. Somente a primeira planilha do Excel é lida; formate os telefones como texto.
+4. Mantenha os cabeçalhos do modelo: **Name**, **Country code** e **Phone number**. Informe o código do país na coluna correspondente ou um número internacional completo com **+** no campo de telefone. O código não é adivinhado.
+5. Confira a prévia. Números inválidos e duplicados são ignorados. Corrija os códigos ausentes, envie novamente e clique em **Save queue (Salvar fila)**.
 
-    <Note>**Call from** es tu número de empresa. **Phone number** es el número de la persona a la que llamas. La lista depende de los números y permisos de tu organización.</Note>
-  </Step>
-  <Step title="Introducir el número do cliente">
-    Escolha el **Country code** del destinatario y escribe los dígitos restantes en **Phone number**. Puedes escribirlos o usar el teclado.
+Abra uma fila para pesquisar contatos e filtrar por horário. Se tiver permissão para gerenciá-la, use **Upload contacts (Enviar contatos)** para adicionar mais; números já presentes são ignorados. Também é possível selecionar conversas na **Team Inbox**, escolher **Calling queue** e adicioná-las a uma fila existente ou nova.
 
-    Por ejemplo, para **+1 202 555 0123**, elige **US +1** y escribe **2025550123**. No introduzcas el código de país dos veces.
+## Horários e novas tentativas
 
-    ![Campos de código de país y número](/images/voice-number/dialer-open.jpg)
+Use **Edit hours (Editar horário)** para definir dias e horários. A configuração vale para suas filas no **horário local de cada contato**, estimado pelo número de telefone. Os modos automático e simultâneo excluem contatos fora do horário ou cujo fuso não pode ser determinado. O horário final deve ser posterior ao inicial.
 
-    - Usa **C** para borrar el número.
-    - Usa el icono de borrar para eliminar el último dígito.
-    - Confirma el código y el número antes de continuar.
+Um contato pode aparecer como **Already called (Já chamado)** mesmo se não atender ou a chamada falhar. Use **Restore (Restaurar)** no menu quando for apropriado tentar novamente. **Skip (Ignorar)** o exclui até ser restaurado; **Do not call (Não ligar)** impede futuras chamadas pela fila.
 
-    <Tip>También puedes pegar un número internacional completo que empiece por **+**. Verifique ambos campos después de pegarlo.</Tip>
-  </Step>
-  <Step title="Iniciar la chamada">
-    Haz clic en **Call**. Eazybe conecta primero el teléfono del navegador y después llama al destinatario. Cuando responde, el marcador muestra **Connected** y el tiempo transcurrido.
+<Warning>**Restore queue (Restaurar fila)** prepara os contatos para outra rodada, mas mantém excluídos os marcados como **Não ligar**. Restaurar um contato individual também remove essa restrição. Faça isso apenas quando uma nova chamada for apropriada.</Warning>
 
-    ![Botón Call y aviso de cobro](/images/voice-number/dialer-open.jpg)
+Só pode haver uma sessão automática ou simultânea por fila. Finalize a sessão ativa antes de outra pessoa começar.
 
-    <Note>Solo puedes tener una chamada a la vez. Termina la chamada actual antes de iniciar otra. O discador permanece abierto para acceder a **End call**.</Note>
-  </Step>
-</Steps>
+## Consultar resultados
 
-## Durante a chamada
+Clique em **Call history (Histórico de chamadas)** no topo ou em **Reports**. Abra uma fila, filtre por usuário, número de voz ou resultado e selecione um contato para ver as chamadas. Você pode exportá-las em CSV.
 
-| Control | Función |
-| --- | --- |
-| **Mute** / **Unmute** | Apaga o activa tu micrófono. |
-| **Hold** / **Resume** | Pone la chamada en espera y la reanuda. **Hold** aparece cuando responde el destinatario. |
-| **Keypad** | Envía dígitos, **\*** o **#** a un menú telefónico o introduce un código. |
-| **End call** | Finaliza la chamada con el botón rojo. |
+## Se não conseguir começar
 
-Antes de llamar, el teclado introduce el número. Durante la chamada, envía tonos al sistema telefónico conectado.
-
-## Depois da chamada
-
-O discador vuelve a la vista de entrada cuando termina. Si no hubo respuesta o no se pudo conectar, puede aparecer un mensaje breve. Abre **Call History** en **CALLS** para revisar las chamadas.
-
-## Solução de problemas
-
-### El teléfono del navegador está desconectado
-
-Se aparecer **Browser phone is offline**, usa el control de conexión del mensaje para conectar el teléfono en esta ventana. Espera a que termine antes de llamar.
-
-![Mensaje Browser phone is offline](/images/voice-number/dialer-offline.jpg)
-
-Si falla, lee el motivo mostrado. Verifique el permiso del micrófono y el dispositivo de audio. Si el teléfono está activo en otra ventana, termina allí la chamada antes de conectarlo aquí.
-
-### No aparece ningún número de voz
-
-**No phone number yet** significa que no hay un número activo disponible. Se aparecer **Buy a number**, úsalo para abrir la compra. Si no, pide al administrador que asigne un número y revise tus permisos.
-
-### La facturación bloquea la chamada
-
-**No subscription** significa que necesitas una suscripción válida. **Insufficient balance** significa que hay que recargar el carteira. El administrador puede usar **View plans** o **Recharge wallet** cuando aparezcan.
-
-### El botón de chamada no está disponible
-
-Verifique que el teléfono del navegador está conectado, que has seleccionado un número en **Call from** y que no estás en otra chamada. Se aparecer **Connecting call updates...**, espera. Se aparecer **Reconnect**, úsalo antes de intentar de nuevo.
-
-### Se rechaza el número
-
-Escolha el **Country code** correcto e introduce los dígitos restantes en **Phone number**. Si no se reconoce el código pegado, selecciónalo de la lista y vuelve a escribir el número.
+- **Sem números ativos:** peça ao administrador para verificar o número e seu acesso.
+- **Telefone do navegador desconectado:** conecte-o nesta janela e confira a permissão do microfone.
+- **Sem assinatura ou saldo insuficiente:** peça a revisão do plano ou uma recarga da carteira.
+- **Sem contatos disponíveis:** confira horários, códigos de país e estados. Restaurar não ignora os horários.
+- **Sessão em andamento:** finalize-a na outra janela ou combine com a pessoa que está usando a fila.

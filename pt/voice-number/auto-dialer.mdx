@@ -1,45 +1,31 @@
 ---
 title: "Discador automático"
-description: "Importe uma lista de contatos e ligue para cada contato em ordem com um intervalo controlado."
+description: "Ligue para os contatos de uma fila, um por vez, com um intervalo entre chamadas."
 ---
 
-O Auto Dialer liga para uma lista revisada, um contato por vez, usando o número de voz selecionado. Você pode enviar um arquivo CSV ou Excel, definir o intervalo entre chamadas e acompanhar cada resultado.
+O **Auto Dialer (Discador automático)** percorre uma fila salva sem você precisar digitar cada número. Confira os [requisitos e a criação de filas](/pt/voice-number/dialer).
 
-<Warning>Enviar uma lista não inicia as chamadas. Elas começam somente depois que você clicar em **Start auto dialer**.</Warning>
+## Iniciar uma sessão
 
-<Steps>
-  <Step title="Abrir o Auto Dialer">
-    Abra **Auto Dialer** em **CALLS**. A página mostra **Upload list**, **Review contacts** e **Start calling**.
+1. Abra **Marketing → Dialer → Auto Dialer**.
+2. Selecione uma fila ou use **Create queue** para enviar contatos. Abrir a fila não inicia chamadas.
+3. Confira quantos contatos podem ser chamados agora e quantos aguardam o horário permitido. Use **Change queue (Trocar fila)** se necessário.
+4. Escolha **Calling from (Ligar de)** e **Time gap between calls (Intervalo entre chamadas)**: um número inteiro de **0 a 60 segundos** ou de **0 a 59 minutos**.
+5. Clique em **Start auto dialer (Iniciar discador automático)**. O primeiro contato disponível é chamado imediatamente. Após uma chamada concluída, começa a contagem regressiva para o próximo.
 
-    ![Auto Dialer upload screen](/images/voice-number/auto-dialer-upload.jpg)
-  </Step>
-  <Step title="Enviar o arquivo de contatos">
-    Em **Contact list**, clique em **Choose file** e selecione um arquivo `.csv`, `.xlsx` ou `.xls`. Cada planilha pode ter até 1.000 contatos mais o cabeçalho e o arquivo deve ter menos de 5 MB. Use colunas separadas para **Name**, **Country Code** e **Phone Number**. O número também pode conter o código do país, como `+14155550101`.
+![Número de origem, intervalo e início destacados com setas azuis](/images/voice-number/call-dialer/pt-auto.png)
 
-    ![Auto Dialer contact upload screen with CSV and Excel sample download buttons](/images/voice-number/auto-dialer-upload.jpg)
+<Note>As capturas foram traduzidas para este guia e os dados pessoais estão ocultos. Os nomes dos controles podem variar conforme o idioma do aplicativo; o texto também inclui os nomes em inglês.</Note>
 
-    <Tip>Use **Download CSV sample** para baixar um modelo CSV ou **Download Excel sample** para baixar um modelo XLS/XLSX. Adicione seus contatos, salve o arquivo e envie-o antes de iniciar o Auto Dialer.</Tip>
-  </Step>
-  <Step title="Revisar e corrigir os contatos">
-    Revise a tabela antes de ligar. A Eazybe detecta as colunas de telefone, nome e código do país. Use **Adjust import settings** se a detecção estiver incorreta. Você também pode escolher uma planilha, alterar **Phone column**, **Name column** ou **Country code column**, e definir **First row contains column names (e.g. Name, Phone)**. Números inválidos aparecem em um aviso âmbar e não serão chamados. Corrija essas linhas e envie o arquivo novamente.
-  </Step>
-  <Step title="Configurar a sessão de chamadas">
-    Em **Calling session**, escolha **Call from** e selecione o número de voz que fará as chamadas. Defina **Time between calls** como um número inteiro e escolha **Seconds** ou **Minutes**. A primeira chamada começa imediatamente; o intervalo se aplica entre as chamadas seguintes.
+<Note>Contatos já tentados, ignorados ou marcados como Não ligar são excluídos até uma restauração apropriada. Contatos fora do horário ou com fuso desconhecido não recebem chamadas automáticas.</Note>
 
-    ![Auto Dialer time-gap selector](/images/voice-number/auto-dialer-gap.jpg)
-  </Step>
-  <Step title="Iniciar e controlar a sessão">
-    Clique em **Start auto dialer**. Os contatos são chamados na ordem da lista. A tabela mostra **Calling**, **On call**, **Done** e cada resultado.
+## Pausar, retomar ou parar
 
-    Enquanto a sessão estiver ativa, **Calling session** mostra **SESSION IN PROGRESS**, o contato atual, o número e **Dialling...**. O contato atual aparece como **Calling** na tabela. Use **Pause**, **Stop**, **Skip call** ou **Mute** para controlar a chamada ativa.
+- Durante a chamada, use microfone, teclado e encerramento como no [Discador](/pt/voice-number/manual-dialer).
+- **Pause after this call (Pausar após esta chamada)** deixa a conversa terminar sem iniciar a próxima.
+- Na contagem regressiva, **Pause (Pausar)** interrompe a espera; **Stop (Parar)** encerra a sessão e mantém os contatos restantes na fila.
+- Use **Resume auto dialer (Retomar discador automático)** para continuar ou **Stop** para finalizar.
 
-    ![Auto Dialer session in progress showing the current contact and call controls](/images/voice-number/auto-dialer-in-progress.png)
+<Info>Se ninguém atender ou uma chamada falhar, o discador pausa. Leia a mensagem, resolva eventuais problemas de conexão e retome para ligar ao próximo contato disponível. Ele não tenta repetidamente o mesmo número.</Info>
 
-    - **Pause** permite que a chamada atual termine e pausa a sessão.
-    - **Stop** encerra a chamada atual e mantém a fila restante.
-    - **Skip call** encerra a chamada atual e passa ao próximo contato.
-    - **Resume** continua uma sessão pausada.
-
-    Mantenha a página aberta e use um fone. As chamadas exigem um número de voz ativo, telefone do navegador, assinatura válida e saldo na carteira.
-  </Step>
-</Steps>
+Mantenha a página aberta. Quando não houver contatos disponíveis, confira a fila e os horários. Consulte os resultados em **Call history** e restaure um contato apenas se desejar outra tentativa.

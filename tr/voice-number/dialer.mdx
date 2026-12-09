@@ -1,95 +1,54 @@
 ---
-title: "Arama ekranı"
-description: "Sesli numaranızdan müşteriyi arayın, arama kontrollerini kullanın ve yaygın sorunları çözün."
+title: "Çağrı çevirici"
+description: "Çevirici, Otomatik çevirici ve Eş zamanlı aramalar arasında seçim yapın; kişi kuyruklarını yönetin."
 ---
 
-Eazybe sesli numaranızdan aynı anda bir kişiyi aramak için **Dialer** kullanın. Tarayıcı üzerinden mikrofon ve hoparlör veya kulaklıkla konuşup dinleyebilirsiniz.
+Eazybe'de **Marketing → Dialer (Pazarlama → Çevirici)** bölümünü açın ve arama yöntemini seçin.
 
-## Aramadan önce
+| Mod | Ne zaman kullanılır? | Nasıl çalışır? |
+| --- | --- | --- |
+| [Çevirici](/tr/voice-number/manual-dialer) | Tek bir görüşme | Numara girin veya kuyruktan bir kişi seçip aramayı başlatın. |
+| [Otomatik çevirici](/tr/voice-number/auto-dialer) | Bir listeyi aramak | Uygun kişileri aralarında bekleme süresi bırakarak tek tek arayın. |
+| [Eş zamanlı aramalar](/tr/voice-number/burst-calling) | Uygun bir kişiye ulaşmak | En fazla beş kişiyi aynı anda arayın ve ilk yanıtlayanla konuşun. |
 
-- Tu organización necesita un número de voz activo y una suscripción que incluya aramas.
-- Tu número de voz debe estar disponible para ti. Si no aparece, pide al administrador que revise su estado y tus permisos.
-- El teléfono del navegador debe estar conectado en la ventana que utilizas. Permite el micrófono cuando Eazybe lo solicite y comprueba los auriculares.
-- Tu organización necesita saldo suficiente en el cüzdan para iniciar una arama.
+![Arama modları, arayan numara ve alıcı alanı mavi oklarla gösteriliyor](/images/voice-number/call-dialer/tr-dialer.png)
 
-<Warning>Las aramas se cobran al cüzdan de tu organización cuando terminan. Al hacer clic en **Call** realizas una arama real al número introducido.</Warning>
+<Note>Ekran görüntüleri bu kılavuz için Türkçeye çevrilmiş, kişisel bilgiler gizlenmiştir. Bu görseller uygulamada Türkçe arayüz bulunduğu anlamına gelmez; denetimlerin İngilizce adları metinde de verilmiştir.</Note>
 
-## Arama yapma
+## Başlamadan önce
 
-<Steps>
-  <Step title="Abrir el marcador">
-    En la barra lateral de Eazybe, abre **Dialer** dentro de **CALLS**. Se abre la ventana **Dialer** con la descripción **Call from your business number**.
+Erişebildiğiniz etkin bir sesli numara, arama içeren bir plan, yeterli cüzdan bakiyesi ve bağlı bir tarayıcı telefonu gerekir. Mikrofon erişimine izin verin ve kulaklık kullanın. **Calling from (Arayan numara)** işletmenizin numarasıdır; müşterinin numarası ayrı girilir.
 
-    ![Ventana del marcador](/images/voice-number/dialer-open.jpg)
+<Note>Kuyruğu açmak veya kaydetmek kimseyi aramaz. **Call**, **Start auto dialer** ve **Start burst** gerçek aramalar başlatır. Kullanım bedeli kuruluşunuzun cüzdanından alınır.</Note>
 
-    <Note>Görünürse **Browser phone is offline**, conecta el teléfono del navegador antes de continuar. Consulta la solución de problemas.</Note>
-  </Step>
-  <Step title="Elegir tu número de voz">
-    Abre **Call from** y selecciona el número de voz para la arama saliente. Si tiene un nombre, aparece junto al número. Kontrol edin la selección antes de cada arama.
+## Kişi kuyruğu oluşturma
 
-    ![Lista Call from con números de voz](/images/voice-number/dialer-call-from.jpg)
+1. **Create queue (Kuyruk oluştur)** düğmesine basın ve bir ad girin.
+2. **Personal (Kişisel)**, **Team shared (Ekip ile paylaşılan)** veya **Organization shared (Kuruluş ile paylaşılan)** seçeneğini belirleyin. Ekip seçeneğinde ilgili ekibi seçin. Kişisel kuyrukları yalnızca oluşturan kişi görür.
+3. **Sample CSV** veya **Sample XLSX** şablonunu indirin, kişileri ekleyin ve dosyayı seçin. En fazla **5 MB** boyutunda CSV, XLS ve XLSX dosyaları desteklenir; bir kuyrukta en fazla **10.000 kişi** olabilir. Excel'in yalnızca ilk çalışma sayfası okunur; telefonları metin olarak biçimlendirin.
+4. Şablon başlıklarını **Name**, **Country code** ve **Phone number** olarak koruyun. Ülke kodunu ayrı sütuna yazın veya telefon alanına **+** ile başlayan tam uluslararası numarayı girin. Ülke kodu tahmin edilmez.
+5. Önizlemeyi kontrol edin. Geçersiz ve yinelenen numaralar atlanır. Eksik ülke kodlarını düzeltip dosyayı yeniden yükleyin, ardından **Save queue (Kuyruğu kaydet)** düğmesine basın.
 
-    <Note>**Call from** es tu número de empresa. **Phone number** es el número de la persona a la que llamas. La lista depende de los números y permisos de tu organización.</Note>
-  </Step>
-  <Step title="Introducir el número del cliente">
-    Seçin el **Country code** del destinatario y escribe los dígitos restantes en **Phone number**. Puedes escribirlos o usar el teclado.
+Kayıtlı kuyruğu açarak kişileri arayabilir ve çalışma saatlerine göre filtreleyebilirsiniz. Yönetme izniniz varsa **Upload contacts (Kişi yükle)** ile yeni kişiler ekleyin; mevcut numaralar atlanır. Ayrıca **Team Inbox** içinde konuşmaları seçip **Calling queue** üzerinden mevcut veya yeni bir kuyruğa ekleyebilirsiniz.
 
-    Por ejemplo, para **+1 202 555 0123**, elige **US +1** y escribe **2025550123**. No introduzcas el código de país dos veces.
+## Çalışma saatleri ve tekrar aramalar
 
-    ![Campos de código de país y número](/images/voice-number/dialer-open.jpg)
+Üstteki **Edit hours (Saatleri düzenle)** ile günleri ve saatleri seçin. Bu ayar, telefon numarasından tahmin edilen **her kişinin yerel saatine** göre tüm kuyruklarınıza uygulanır. Otomatik ve eş zamanlı modlar saat dışında kalan veya saat dilimi belirlenemeyen kişileri aramaz. Bitiş saati başlangıçtan sonra olmalıdır.
 
-    - Usa **C** para borrar el número.
-    - Usa el icono de borrar para eliminar el último dígito.
-    - Confirma el código y el número antes de continuar.
+Yanıtsız veya başarısız bir denemeden sonra da **Already called (Daha önce arandı)** görünebilir. Yeniden aramak uygunsa kişi menüsündeki **Restore (Geri yükle)** seçeneğini kullanın. **Skip (Atla)** kişiyi geri yüklenene kadar dışarıda bırakır; **Do not call (Arama yapma)** sonraki kuyruk aramalarını engeller.
 
-    <Tip>También puedes pegar un número internacional completo que empiece por **+**. Kontrol edin ambos campos después de pegarlo.</Tip>
-  </Step>
-  <Step title="Iniciar la arama">
-    Haz clic en **Call**. Eazybe conecta primero el teléfono del navegador y después llama al destinatario. Cuando responde, el marcador muestra **Connected** y el tiempo transcurrido.
+<Warning>**Restore queue (Kuyruğu geri yükle)** kişileri yeni bir tur için sıfırlar, ancak **Arama yapma** işaretli kişileri hariç tutar. Tek bir kişiyi geri yüklemek bu kısıtlamayı da kaldırır. Bunu yalnızca yeniden aramak uygun olduğunda yapın.</Warning>
 
-    ![Botón Call y aviso de cobro](/images/voice-number/dialer-open.jpg)
+Bir kuyrukta aynı anda yalnızca bir otomatik veya eş zamanlı oturum çalışabilir. Başka biri başlamadan önce etkin oturumu bitirin.
 
-    <Note>Solo puedes tener una arama a la vez. Termina la arama actual antes de iniciar otra. Arama ekranı permanece abierto para acceder a **End call**.</Note>
-  </Step>
-</Steps>
+## Sonuçları inceleme
 
-## Görüşme sırasında
+Üstteki **Call history (Arama geçmişi)** bağlantısını veya **Reports** bölümünü açın. Kuyruk seçin, kullanıcıya, sesli numaraya veya sonuca göre filtreleyin; aramalarını görmek için kişiyi açın. Kayıtları CSV olarak dışa aktarabilirsiniz.
 
-| Control | Función |
-| --- | --- |
-| **Mute** / **Unmute** | Apaga o activa tu micrófono. |
-| **Hold** / **Resume** | Pone la arama en espera y la reanuda. **Hold** aparece cuando responde el destinatario. |
-| **Keypad** | Envía dígitos, **\*** o **#** a un menú telefónico o introduce un código. |
-| **End call** | Finaliza la arama con el botón rojo. |
+## Başlatamıyorsanız
 
-Antes de llamar, el teclado introduce el número. Durante la arama, envía tonos al sistema telefónico conectado.
-
-## Görüşmeden sonra
-
-Arama ekranı vuelve a la vista de entrada cuando termina. Si no hubo respuesta o no se pudo conectar, puede aparecer un mensaje breve. Abre **Call History** en **CALLS** para revisar las aramas.
-
-## Sorun giderme
-
-### El teléfono del navegador está desconectado
-
-Görünürse **Browser phone is offline**, usa el control de conexión del mensaje para conectar el teléfono en esta ventana. Espera a que termine antes de llamar.
-
-![Mensaje Browser phone is offline](/images/voice-number/dialer-offline.jpg)
-
-Si falla, lee el motivo mostrado. Kontrol edin el permiso del micrófono y el dispositivo de audio. Si el teléfono está activo en otra ventana, termina allí la arama antes de conectarlo aquí.
-
-### No aparece ningún número de voz
-
-**No phone number yet** significa que no hay un número activo disponible. Görünürse **Buy a number**, úsalo para abrir la compra. Si no, pide al administrador que asigne un número y revise tus permisos.
-
-### La facturación bloquea la arama
-
-**No subscription** significa que necesitas una suscripción válida. **Insufficient balance** significa que hay que recargar el cüzdan. El administrador puede usar **View plans** o **Recharge wallet** cuando aparezcan.
-
-### El botón de arama no está disponible
-
-Kontrol edin que el teléfono del navegador está conectado, que has seleccionado un número en **Call from** y que no estás en otra arama. Görünürse **Connecting call updates...**, espera. Görünürse **Reconnect**, úsalo antes de intentar de nuevo.
-
-### Se rechaza el número
-
-Seçin el **Country code** correcto e introduce los dígitos restantes en **Phone number**. Si no se reconoce el código pegado, selecciónalo de la lista y vuelve a escribir el número.
+- **Etkin numara yok:** yöneticinizden numarayı ve erişiminizi kontrol etmesini isteyin.
+- **Tarayıcı telefonu çevrimdışı:** bu pencerede bağlayın ve mikrofon iznini kontrol edin.
+- **Abonelik yok veya bakiye yetersiz:** planın kontrol edilmesini veya cüzdana bakiye yüklenmesini isteyin.
+- **Aranabilecek kişi yok:** saatleri, ülke kodlarını ve kişi durumlarını kontrol edin. Geri yükleme çalışma saatlerini geçersiz kılmaz.
+- **Oturum zaten çalışıyor:** diğer pencerede bitirin veya kuyruğu kullanan ekip arkadaşınızla görüşün.

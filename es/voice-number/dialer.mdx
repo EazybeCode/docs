@@ -1,95 +1,54 @@
 ---
-title: "Marcador"
-description: "Llama a un cliente desde tu número de voz, usa los controles y resuelve problemas comunes."
+title: "Marcador de llamadas"
+description: "Elige entre Marcador, Marcador automático y Llamadas simultáneas, y organiza tus colas de contactos."
 ---
 
-Usa **Dialer** para llamar a una persona a la vez desde tu número de voz de Eazybe. Hablas y escuchas desde el navegador mediante el micrófono y los altavoces del ordenador o unos auriculares.
+Abre **Marketing → Dialer (Marcador)** en Eazybe y elige el modo de llamada.
 
-## Antes de llamar
+| Modo | Cuándo usarlo | Funcionamiento |
+| --- | --- | --- |
+| [Marcador](/es/voice-number/manual-dialer) | Una conversación | Introduce un número o selecciona un contacto e inicia la llamada. |
+| [Marcador automático](/es/voice-number/auto-dialer) | Recorrer una lista | Llama a los contactos disponibles de uno en uno, con un intervalo entre llamadas. |
+| [Llamadas simultáneas](/es/voice-number/burst-calling) | Encontrar a alguien disponible | Llama hasta a cinco contactos a la vez y conecta con el primero que responda. |
 
-- Tu organización necesita un número de voz activo y una suscripción que incluya llamadas.
-- Tu número de voz debe estar disponible para ti. Si no aparece, pide al administrador que revise su estado y tus permisos.
-- El teléfono del navegador debe estar conectado en la ventana que utilizas. Permite el micrófono cuando Eazybe lo solicite y comprueba los auriculares.
-- Tu organización necesita saldo suficiente en el monedero para iniciar una llamada.
+![Modos de llamada, número de origen y destinatario señalados con flechas azules](/images/voice-number/call-dialer/es-dialer.png)
 
-<Warning>Las llamadas se cobran al monedero de tu organización cuando terminan. Al hacer clic en **Call** realizas una llamada real al número introducido.</Warning>
+<Note>Las capturas se han traducido para esta guía y los datos personales están ocultos. Los nombres de los controles pueden variar según el idioma de tu aplicación; el texto incluye sus nombres en inglés.</Note>
 
-## Realizar una llamada
+## Antes de empezar
 
-<Steps>
-  <Step title="Abrir el marcador">
-    En la barra lateral de Eazybe, abre **Dialer** dentro de **CALLS**. Se abre la ventana **Dialer** con la descripción **Call from your business number**.
+Necesitas un número de voz activo al que tengas acceso, un plan con llamadas, saldo en el monedero y el teléfono del navegador conectado. Permite el micrófono y utiliza auriculares. **Calling from (Llamar desde)** es tu número de empresa; el destinatario se introduce por separado.
 
-    ![Ventana del marcador](/images/voice-number/dialer-open.jpg)
+<Note>Abrir o guardar una cola no llama a nadie. **Call**, **Start auto dialer** y **Start burst** inician llamadas reales, cuyo uso se cobra al monedero de la organización.</Note>
 
-    <Note>Si aparece **Browser phone is offline**, conecta el teléfono del navegador antes de continuar. Consulta la solución de problemas.</Note>
-  </Step>
-  <Step title="Elegir tu número de voz">
-    Abre **Call from** y selecciona el número de voz para la llamada saliente. Si tiene un nombre, aparece junto al número. Comprueba la selección antes de cada llamada.
+## Crear una cola de contactos
 
-    ![Lista Call from con números de voz](/images/voice-number/dialer-call-from.jpg)
+1. Haz clic en **Create queue (Crear cola)** e introduce un nombre.
+2. Elige **Personal**, **Team shared (Compartida con el equipo)** o **Organization shared (Compartida con la organización)**. Si eliges equipo, selecciónalo. Las colas personales solo son visibles para su creador.
+3. Descarga **Sample CSV** o **Sample XLSX**, añade los contactos y selecciona el archivo. Se admiten CSV, XLS y XLSX de hasta **5 MB**, con un máximo de **10.000 contactos por cola**. Solo se lee la primera hoja de Excel; guarda los teléfonos como texto.
+4. Conserva los encabezados de la plantilla: **Name**, **Country code** y **Phone number**. Incluye el prefijo en su columna o un número internacional completo con **+** en el campo de teléfono. El sistema no adivina el prefijo.
+5. Revisa la vista previa. Se omiten números inválidos y duplicados. Corrige los prefijos que falten, vuelve a cargar el archivo y pulsa **Save queue (Guardar cola)**.
 
-    <Note>**Call from** es tu número de empresa. **Phone number** es el número de la persona a la que llamas. La lista depende de los números y permisos de tu organización.</Note>
-  </Step>
-  <Step title="Introducir el número del cliente">
-    Elige el **Country code** del destinatario y escribe los dígitos restantes en **Phone number**. Puedes escribirlos o usar el teclado.
+Abre una cola para buscar contactos y filtrarlos por horario. Si tienes permiso para administrarla, usa **Upload contacts (Cargar contactos)** para añadir más; se omiten los números que ya existen. También puedes seleccionar conversaciones en **Team Inbox**, pulsar **Calling queue** y añadirlas a una cola existente o nueva.
 
-    Por ejemplo, para **+1 202 555 0123**, elige **US +1** y escribe **2025550123**. No introduzcas el código de país dos veces.
+## Horarios y nuevos intentos
 
-    ![Campos de código de país y número](/images/voice-number/dialer-open.jpg)
+Pulsa **Edit hours (Editar horario)** para elegir días y horas. El horario se aplica a tus colas en la **hora local de cada contacto**, estimada a partir del teléfono. Los modos automático y simultáneo excluyen contactos fuera de horario o con zona horaria desconocida. La hora final debe ser posterior a la inicial.
 
-    - Usa **C** para borrar el número.
-    - Usa el icono de borrar para eliminar el último dígito.
-    - Confirma el código y el número antes de continuar.
+Un contacto puede aparecer como **Already called (Ya llamado)** aunque no haya respondido o la llamada haya fallado. Usa **Restore (Restaurar)** en su menú si corresponde volver a intentarlo. **Skip (Omitir)** lo excluye hasta restaurarlo; **Do not call (No llamar)** evita futuras llamadas desde la cola.
 
-    <Tip>También puedes pegar un número internacional completo que empiece por **+**. Comprueba ambos campos después de pegarlo.</Tip>
-  </Step>
-  <Step title="Iniciar la llamada">
-    Haz clic en **Call**. Eazybe conecta primero el teléfono del navegador y después llama al destinatario. Cuando responde, el marcador muestra **Connected** y el tiempo transcurrido.
+<Warning>**Restore queue (Restaurar cola)** prepara los contactos para otra ronda, pero mantiene excluidos los marcados como **No llamar**. Restaurar un contacto individual también elimina esa restricción. Hazlo solo cuando corresponda volver a llamar.</Warning>
 
-    ![Botón Call y aviso de cobro](/images/voice-number/dialer-open.jpg)
+Solo puede ejecutarse una sesión automática o simultánea por cola. Finaliza la sesión activa antes de que otra persona la utilice.
 
-    <Note>Solo puedes tener una llamada a la vez. Termina la llamada actual antes de iniciar otra. El marcador permanece abierto para acceder a **End call**.</Note>
-  </Step>
-</Steps>
+## Consultar resultados
 
-## Durante la llamada
+Abre **Call history (Historial de llamadas)** en la parte superior o en **Reports**. Selecciona una cola, filtra por usuario, número de voz o resultado y abre un contacto para ver sus llamadas. Puedes exportarlas a CSV.
 
-| Control | Función |
-| --- | --- |
-| **Mute** / **Unmute** | Apaga o activa tu micrófono. |
-| **Hold** / **Resume** | Pone la llamada en espera y la reanuda. **Hold** aparece cuando responde el destinatario. |
-| **Keypad** | Envía dígitos, **\*** o **#** a un menú telefónico o introduce un código. |
-| **End call** | Finaliza la llamada con el botón rojo. |
+## Si no puedes empezar
 
-Antes de llamar, el teclado introduce el número. Durante la llamada, envía tonos al sistema telefónico conectado.
-
-## Después de la llamada
-
-El marcador vuelve a la vista de entrada cuando termina. Si no hubo respuesta o no se pudo conectar, puede aparecer un mensaje breve. Abre **Call History** en **CALLS** para revisar las llamadas.
-
-## Solución de problemas
-
-### El teléfono del navegador está desconectado
-
-Si aparece **Browser phone is offline**, usa el control de conexión del mensaje para conectar el teléfono en esta ventana. Espera a que termine antes de llamar.
-
-![Mensaje Browser phone is offline](/images/voice-number/dialer-offline.jpg)
-
-Si falla, lee el motivo mostrado. Comprueba el permiso del micrófono y el dispositivo de audio. Si el teléfono está activo en otra ventana, termina allí la llamada antes de conectarlo aquí.
-
-### No aparece ningún número de voz
-
-**No phone number yet** significa que no hay un número activo disponible. Si aparece **Buy a number**, úsalo para abrir la compra. Si no, pide al administrador que asigne un número y revise tus permisos.
-
-### La facturación bloquea la llamada
-
-**No subscription** significa que necesitas una suscripción válida. **Insufficient balance** significa que hay que recargar el monedero. El administrador puede usar **View plans** o **Recharge wallet** cuando aparezcan.
-
-### El botón de llamada no está disponible
-
-Comprueba que el teléfono del navegador está conectado, que has seleccionado un número en **Call from** y que no estás en otra llamada. Si aparece **Connecting call updates...**, espera. Si aparece **Reconnect**, úsalo antes de intentar de nuevo.
-
-### Se rechaza el número
-
-Elige el **Country code** correcto e introduce los dígitos restantes en **Phone number**. Si no se reconoce el código pegado, selecciónalo de la lista y vuelve a escribir el número.
+- **Sin números activos:** pide al administrador que compruebe el número y tus permisos.
+- **Teléfono del navegador desconectado:** conéctalo en esta ventana y revisa el permiso del micrófono.
+- **Sin suscripción o saldo insuficiente:** pide que revisen el plan o recarguen el monedero.
+- **Sin contactos disponibles:** revisa horarios, prefijos y estados. Restaurar no anula el horario.
+- **Sesión en curso:** finalízala en la otra ventana o coordínate con el compañero que usa la cola.

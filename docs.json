@@ -127,9 +127,16 @@
                 "icon": "phone",
                 "pages": [
                   "en/voice-number/overview",
-                  "en/voice-number/dialer",
+                  {
+                    "group": "Call Dialer",
+                    "pages": [
+                      "en/voice-number/dialer",
+                      "en/voice-number/manual-dialer",
+                      "en/voice-number/auto-dialer",
+                      "en/voice-number/burst-calling"
+                    ]
+                  },
                   "en/voice-number/hubspot-dialer",
-                  "en/voice-number/auto-dialer",
                   "en/voice-number/phone-numbers",
                   "en/voice-number/business-verification",
                   "en/voice-number/call-history",
@@ -993,9 +1000,16 @@
                 "icon": "phone",
                 "pages": [
                   "es/voice-number/overview",
-                  "es/voice-number/dialer",
+                  {
+                    "group": "Marcador de llamadas",
+                    "pages": [
+                      "es/voice-number/dialer",
+                      "es/voice-number/manual-dialer",
+                      "es/voice-number/auto-dialer",
+                      "es/voice-number/burst-calling"
+                    ]
+                  },
                   "es/voice-number/hubspot-dialer",
-                  "es/voice-number/auto-dialer",
                   "es/voice-number/phone-numbers",
                   "es/voice-number/business-verification",
                   "es/voice-number/call-history",
@@ -1793,9 +1807,16 @@
                 "icon": "phone",
                 "pages": [
                   "pt/voice-number/overview",
-                  "pt/voice-number/dialer",
+                  {
+                    "group": "Discador de chamadas",
+                    "pages": [
+                      "pt/voice-number/dialer",
+                      "pt/voice-number/manual-dialer",
+                      "pt/voice-number/auto-dialer",
+                      "pt/voice-number/burst-calling"
+                    ]
+                  },
                   "pt/voice-number/hubspot-dialer",
-                  "pt/voice-number/auto-dialer",
                   "pt/voice-number/phone-numbers",
                   "pt/voice-number/business-verification",
                   "pt/voice-number/call-history",
@@ -2601,9 +2622,16 @@
                 "icon": "phone",
                 "pages": [
                   "tr/voice-number/overview",
-                  "tr/voice-number/dialer",
+                  {
+                    "group": "Çağrı çevirici",
+                    "pages": [
+                      "tr/voice-number/dialer",
+                      "tr/voice-number/manual-dialer",
+                      "tr/voice-number/auto-dialer",
+                      "tr/voice-number/burst-calling"
+                    ]
+                  },
                   "tr/voice-number/hubspot-dialer",
-                  "tr/voice-number/auto-dialer",
                   "tr/voice-number/phone-numbers",
                   "tr/voice-number/business-verification",
                   "tr/voice-number/call-history",
