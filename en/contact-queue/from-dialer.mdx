@@ -1,0 +1,46 @@
+---
+title: "Add Contacts from Dialer"
+description: "Upload a spreadsheet to create a calling queue or add contacts to one you already use."
+---
+
+Use a spreadsheet to build a calling queue. You will see a preview before you save, so you can check the numbers and correct mistakes.
+
+<Steps>
+<Step title="Open Create queue">
+Go to **Marketing → Dialer**. In **Contact queues**, click **Create queue**.
+
+![Open Create queue](/images/contact-queue/en-queue-list.png)
+</Step>
+<Step title="Name your queue and choose a file">
+Enter a **Queue name** and choose **Queue visibility**. Select **Personal** for your own list, **Team shared** for a chosen team, or **Organization shared** for everyone in the organization.
+
+Download **Sample CSV** or **Sample XLSX** and replace the sample rows with your contacts. Keep the column headings **Name**, **Country code**, and **Phone number**. Put the country code in its own column, for example **1** beside **2025550123**. Then click **Choose a contact file** and select your completed file.
+
+<Note>Use CSV, XLS or XLSX, up to **5 MB** and **10,000 contact rows**. For Excel, put your contacts on the first worksheet and format phone-number cells as text. Keep the template’s column headings in English, even if your app uses another language.</Note>
+
+![Name your queue and choose a file](/images/contact-queue/en-create-queue.png)
+</Step>
+<Step title="Check the preview and save">
+The preview shows **valid**, **invalid**, and **duplicates** counts, followed by the contacts that can be added. Invalid numbers and repeated numbers in the file are skipped. If a country code or number is wrong, correct your file and choose it again.
+
+When the preview looks right, click **Save queue** at the bottom of the dialog; scroll down if needed. A confirmation tells you the queue was saved, and you can open it from **Contact queues**.
+
+<Warning>The preview uses two fictional contacts. Use your own contact list for real calls. You can [download the demo CSV](/images/contact-queue/contact-queue-demo.csv) to check the format.</Warning>
+
+![Check the preview and save](/images/contact-queue/en-upload-preview.png)
+</Step>
+</Steps>
+
+## Add more contacts to an existing queue
+
+Open the queue in **Marketing → Dialer** and click **Upload contacts**. Choose your file, check the preview, then click **Add contacts** (the button includes the number to add). New contacts go to the end of the list. Numbers already in the queue are skipped, and the queue’s name and visibility stay the same.
+
+## If you cannot add contacts
+
+- **No valid contacts:** check that phone numbers include country codes and that the template headings are unchanged.
+- **The file cannot be read:** save it again as CSV or XLSX. Remove any password protection before uploading.
+- **The queue is full:** the 10,000-contact limit includes contacts already saved. Split your list into separate queues.
+- **Save queue is unavailable:** enter a name, select a team if needed, and upload at least one valid contact.
+- **Upload contacts is missing:** you do not have permission to manage this queue. Ask its owner or an admin to check your access.
+
+[Overview](/en/contact-queue/overview)

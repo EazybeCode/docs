@@ -146,6 +146,15 @@
                 ]
               },
               {
+                "group": "Contact Queue",
+                "icon": "address-book",
+                "pages": [
+                  "en/contact-queue/overview",
+                  "en/contact-queue/from-team-inbox",
+                  "en/contact-queue/from-dialer"
+                ]
+              },
+              {
                 "group": "Message Templates",
                 "icon": "message",
                 "pages": [
@@ -1019,6 +1028,15 @@
                 ]
               },
               {
+                "group": "Cola de contactos",
+                "icon": "address-book",
+                "pages": [
+                  "es/contact-queue/overview",
+                  "es/contact-queue/from-team-inbox",
+                  "es/contact-queue/from-dialer"
+                ]
+              },
+              {
                 "group": "Difusiones",
                 "icon": "bullhorn",
                 "pages": [
@@ -1823,6 +1841,15 @@
                   "pt/voice-number/call-analytics",
                   "pt/voice-number/sms",
                   "pt/voice-number/billing-subscription"
+                ]
+              },
+              {
+                "group": "Fila de contatos",
+                "icon": "address-book",
+                "pages": [
+                  "pt/contact-queue/overview",
+                  "pt/contact-queue/from-team-inbox",
+                  "pt/contact-queue/from-dialer"
                 ]
               },
               {
@@ -2638,6 +2665,15 @@
                   "tr/voice-number/call-analytics",
                   "tr/voice-number/sms",
                   "tr/voice-number/billing-subscription"
+                ]
+              },
+              {
+                "group": "Kişi Kuyruğu",
+                "icon": "address-book",
+                "pages": [
+                  "tr/contact-queue/overview",
+                  "tr/contact-queue/from-team-inbox",
+                  "tr/contact-queue/from-dialer"
                 ]
               },
               {

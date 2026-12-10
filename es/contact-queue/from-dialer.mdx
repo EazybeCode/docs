@@ -1,0 +1,48 @@
+---
+title: "Añadir contactos desde el marcador"
+description: "Carga una hoja de cálculo para crear una cola o añadir contactos a una que ya utilizas."
+---
+
+Utiliza una hoja de cálculo para preparar una cola de llamadas. Antes de guardar, podrás revisar los números y corregir errores en la vista previa.
+
+<Note>Las capturas están traducidas para esta guía. Los nombres en inglés se incluyen para que puedas localizar los controles si tu aplicación está en inglés.</Note>
+
+<Steps>
+<Step title="Abre Crear cola">
+Ve a **Marketing → Dialer (Marcador)**. En **Contact queues (Colas de contactos)**, pulsa **Create queue (Crear cola)**.
+
+![Abre Crear cola](/images/contact-queue/es-queue-list.png)
+</Step>
+<Step title="Pon un nombre y elige el archivo">
+Introduce **Queue name (Nombre de la cola)** y elige **Queue visibility (Visibilidad)**: **Personal** para ti, **Team shared** para un equipo u **Organization shared** para toda la organización.
+
+Descarga **Sample CSV** o **Sample XLSX** y sustituye las filas de ejemplo por tus contactos. Conserva los encabezados **Name**, **Country code** y **Phone number**. Escribe el prefijo en su propia columna, por ejemplo **1** junto a **2025550123**. Pulsa **Choose a contact file (Elegir archivo de contactos)** y selecciona el archivo.
+
+<Note>Se admiten CSV, XLS y XLSX de hasta **5 MB** y **10.000 filas de contactos**. En Excel, utiliza la primera hoja y guarda los teléfonos como texto. Conserva los encabezados de la plantilla en inglés, aunque la aplicación use otro idioma.</Note>
+
+![Pon un nombre y elige el archivo](/images/contact-queue/es-create-queue.png)
+</Step>
+<Step title="Revisa la vista previa y guarda">
+La vista previa muestra los contactos **válidos**, **inválidos** y **duplicados**, junto con los que se pueden añadir. Se omiten los números inválidos y los repetidos dentro del archivo. Si falta un prefijo o hay un error, corrige el archivo y vuelve a seleccionarlo.
+
+Pulsa **Save queue (Guardar cola)** al final del cuadro; desplázate hacia abajo si hace falta. Verás una confirmación y podrás abrir la cola desde **Contact queues**.
+
+<Warning>La vista previa utiliza dos contactos ficticios. Para llamadas reales, usa tu propia lista. Puedes [descargar el CSV de demostración](/images/contact-queue/contact-queue-demo.csv) para consultar el formato.</Warning>
+
+![Revisa la vista previa y guarda](/images/contact-queue/es-upload-preview.png)
+</Step>
+</Steps>
+
+## Añadir más contactos a una cola existente
+
+Abre la cola en **Marketing → Dialer** y pulsa **Upload contacts (Cargar contactos)**. Elige el archivo, revisa la vista previa y pulsa **Add contacts (Añadir contactos)**; el botón incluye la cantidad. Los nuevos contactos se añaden al final. Se omiten los números que ya existen y se conservan el nombre y la visibilidad de la cola.
+
+## Si no puedes añadir contactos
+
+- **No hay contactos válidos:** comprueba los prefijos y los encabezados de la plantilla.
+- **No se puede leer el archivo:** guárdalo de nuevo como CSV o XLSX y quita cualquier contraseña.
+- **La cola está llena:** el límite de 10.000 incluye los contactos guardados. Divide la lista en varias colas.
+- **No puedes guardar:** introduce un nombre, selecciona un equipo si corresponde y carga al menos un contacto válido.
+- **No aparece Upload contacts:** pide al propietario o al administrador que revise tu permiso para gestionar la cola.
+
+[Descripción general](/es/contact-queue/overview)

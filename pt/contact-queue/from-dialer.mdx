@@ -1,0 +1,48 @@
+---
+title: "Adicionar contatos pelo discador"
+description: "Envie uma planilha para criar uma fila ou adicionar contatos a uma que você já usa."
+---
+
+Use uma planilha para montar sua fila de chamadas. Antes de salvar, você poderá conferir os números e corrigir erros na prévia.
+
+<Note>As capturas foram traduzidas para este guia. Os nomes em inglês também aparecem no texto para ajudar você a encontrar os controles se o aplicativo estiver em inglês.</Note>
+
+<Steps>
+<Step title="Abra Criar fila">
+Acesse **Marketing → Dialer (Discador)**. Em **Contact queues (Filas de contatos)**, clique em **Create queue (Criar fila)**.
+
+![Abra Criar fila](/images/contact-queue/pt-queue-list.png)
+</Step>
+<Step title="Dê um nome à fila e escolha o arquivo">
+Preencha **Queue name (Nome da fila)** e escolha **Queue visibility (Visibilidade)**: **Personal** para sua lista, **Team shared** para uma equipe ou **Organization shared** para toda a organização.
+
+Baixe **Sample CSV** ou **Sample XLSX** e substitua os exemplos pelos seus contatos. Mantenha os cabeçalhos **Name**, **Country code** e **Phone number**. Coloque o código do país na própria coluna, por exemplo **1** ao lado de **2025550123**. Clique em **Choose a contact file (Escolher arquivo de contatos)** e selecione o arquivo.
+
+<Note>Use CSV, XLS ou XLSX de até **5 MB** e **10.000 linhas de contatos**. No Excel, coloque os contatos na primeira aba e formate os telefones como texto. Mantenha os cabeçalhos do modelo em inglês, mesmo que o aplicativo esteja em outro idioma.</Note>
+
+![Dê um nome à fila e escolha o arquivo](/images/contact-queue/pt-create-queue.png)
+</Step>
+<Step title="Confira a prévia e salve">
+A prévia mostra as quantidades de contatos **válidos**, **inválidos** e **duplicados**, seguidas dos contatos que podem ser adicionados. Números inválidos e repetidos no arquivo são ignorados. Corrija códigos de país ou telefones incorretos no arquivo e selecione-o novamente.
+
+Clique em **Save queue (Salvar fila)** no final da janela; role para baixo se necessário. Uma confirmação informa que a fila foi salva, e você poderá abri-la em **Contact queues**.
+
+<Warning>A prévia usa dois contatos fictícios. Use sua própria lista para chamadas reais. Você pode [baixar o CSV de demonstração](/images/contact-queue/contact-queue-demo.csv) para consultar o formato.</Warning>
+
+![Confira a prévia e salve](/images/contact-queue/pt-upload-preview.png)
+</Step>
+</Steps>
+
+## Adicionar mais contatos a uma fila existente
+
+Abra a fila em **Marketing → Dialer** e clique em **Upload contacts (Enviar contatos)**. Escolha o arquivo, confira a prévia e clique em **Add contacts (Adicionar contatos)**; o botão inclui a quantidade. Os novos contatos entram no final da lista. Números já existentes são ignorados, e o nome e a visibilidade permanecem iguais.
+
+## Se você não conseguir adicionar contatos
+
+- **Nenhum contato válido:** confira os códigos de país e os cabeçalhos do modelo.
+- **O arquivo não pode ser lido:** salve novamente como CSV ou XLSX e remova a proteção por senha.
+- **A fila está cheia:** o limite de 10.000 inclui os contatos já salvos. Divida a lista em filas diferentes.
+- **Não consegue salvar:** preencha o nome, selecione uma equipe quando necessário e envie pelo menos um contato válido.
+- **Upload contacts não aparece:** peça ao proprietário ou administrador para conferir sua permissão de gerenciar a fila.
+
+[Visão geral](/pt/contact-queue/overview)

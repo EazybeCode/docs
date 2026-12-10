@@ -1,0 +1,206 @@
+{
+  "mode": "Built-in image generation/editing",
+  "assets": [
+    {
+      "language": "es",
+      "file": "images/contact-queue/es-queue-list.png",
+      "original_capture": "images/contact-queue/originals/queue-list.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Translate every English UI label and description into natural Spanish. Keep contact names sarthak, Sarthak U, personal1, queue2, queue1 unchanged. Keep filename contact-queue-demo.csv, phone numbers +12025550123 and +12025550124 and all numeric counts EXACTLY. Translate Demo follow-ups, Demo Contact One, Demo Contact Two naturally. Do not translate CSV column headers Name, Country code, Phone number as these are required literal template fields. Highlight Create queue with thin blue outline and Contact queues title with blue underline. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface.",
+        "Crop to ONLY the Contact queues card with its entire frame. Exclude left sidebar and top page title/header. Replace counts lines EXACTLY: first \"5 contactos · 3 dentro del horario de llamadas\"; second \"4 contactos · 4 dentro del horario de llamadas\"; third \"8 contactos · 6 dentro del horario de llamadas\". Keep queue names and all numbers."
+      ]
+    },
+    {
+      "language": "en",
+      "file": "images/contact-queue/en-queue-list.png",
+      "original_capture": "images/contact-queue/originals/queue-list.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Keep all original English text exactly. Highlight Create queue with thin blue outline and Contact queues title with blue underline. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface."
+      ]
+    },
+    {
+      "language": "tr",
+      "file": "images/contact-queue/tr-queue-list.png",
+      "original_capture": "images/contact-queue/originals/queue-list.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Translate every English UI label and description into natural Turkish. Keep contact names sarthak, Sarthak U, personal1, queue2, queue1 unchanged. Keep filename contact-queue-demo.csv, phone numbers +12025550123 and +12025550124 and all numeric counts EXACTLY. Translate Demo follow-ups, Demo Contact One, Demo Contact Two naturally. Do not translate CSV column headers Name, Country code, Phone number as these are required literal template fields. Highlight Create queue with thin blue outline and Contact queues title with blue underline. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface.",
+        "Crop to ONLY the Contact queues card with its entire frame. Exclude left sidebar and top page title/header. Replace heading with \"Kişi kuyrukları\". Replace counts lines EXACTLY: first \"5 kişi · 3 kişi çalışma saatleri içinde\"; second \"4 kişi · 4 kişi çalışma saatleri içinde\"; third \"8 kişi · 6 kişi çalışma saatleri içinde\". Replace shared badge with \"Kuruluşla paylaşılan\". Keep queue names and all numbers."
+      ]
+    },
+    {
+      "language": "pt",
+      "file": "images/contact-queue/pt-queue-list.png",
+      "original_capture": "images/contact-queue/originals/queue-list.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Translate every English UI label and description into natural Brazilian Portuguese. Keep contact names sarthak, Sarthak U, personal1, queue2, queue1 unchanged. Keep filename contact-queue-demo.csv, phone numbers +12025550123 and +12025550124 and all numeric counts EXACTLY. Translate Demo follow-ups, Demo Contact One, Demo Contact Two naturally. Do not translate CSV column headers Name, Country code, Phone number as these are required literal template fields. Highlight Create queue with thin blue outline and Contact queues title with blue underline. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface.",
+        "Crop to ONLY the Contact queues card with its entire frame. Exclude left sidebar and top page title/header. Preserve all text and controls inside the card exactly."
+      ]
+    },
+    {
+      "language": "es",
+      "file": "images/contact-queue/es-create-queue.png",
+      "original_capture": "images/contact-queue/originals/create-queue.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Translate every English UI label and description into natural Spanish. Keep contact names sarthak, Sarthak U, personal1, queue2, queue1 unchanged. Keep filename contact-queue-demo.csv, phone numbers +12025550123 and +12025550124 and all numeric counts EXACTLY. Translate Demo follow-ups, Demo Contact One, Demo Contact Two naturally. Do not translate CSV column headers Name, Country code, Phone number as these are required literal template fields. Highlight Queue name and Queue visibility fields with thin blue outline. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface."
+      ]
+    },
+    {
+      "language": "en",
+      "file": "images/contact-queue/en-create-queue.png",
+      "original_capture": "images/contact-queue/originals/create-queue.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Keep all original English text exactly. Highlight Queue name and Queue visibility fields with thin blue outline. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface."
+      ]
+    },
+    {
+      "language": "pt",
+      "file": "images/contact-queue/pt-create-queue.png",
+      "original_capture": "images/contact-queue/originals/create-queue.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Translate every English UI label and description into natural Brazilian Portuguese. Keep contact names sarthak, Sarthak U, personal1, queue2, queue1 unchanged. Keep filename contact-queue-demo.csv, phone numbers +12025550123 and +12025550124 and all numeric counts EXACTLY. Translate Demo follow-ups, Demo Contact One, Demo Contact Two naturally. Do not translate CSV column headers Name, Country code, Phone number as these are required literal template fields. Highlight Queue name and Queue visibility fields with thin blue outline. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface."
+      ]
+    },
+    {
+      "language": "en",
+      "file": "images/contact-queue/en-upload-preview.png",
+      "original_capture": "images/contact-queue/originals/upload-preview.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Keep all original English text exactly. Highlight the 2 valid · 0 invalid · 0 duplicates line using blue underline. Preserve existing cropping; do not invent any footer. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface."
+      ]
+    },
+    {
+      "language": "tr",
+      "file": "images/contact-queue/tr-create-queue.png",
+      "original_capture": "images/contact-queue/originals/create-queue.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Translate every English UI label and description into natural Turkish. Keep contact names sarthak, Sarthak U, personal1, queue2, queue1 unchanged. Keep filename contact-queue-demo.csv, phone numbers +12025550123 and +12025550124 and all numeric counts EXACTLY. Translate Demo follow-ups, Demo Contact One, Demo Contact Two naturally. Do not translate CSV column headers Name, Country code, Phone number as these are required literal template fields. Highlight Queue name and Queue visibility fields with thin blue outline. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface.",
+        "Replace only the small gray bottom instruction with EXACT Turkish text: \"En fazla 10.000 satır. Excel: ilk çalışma sayfası, telefon numaraları metin biçiminde.\" This says numbers formatted as text. Preserve all else exactly."
+      ]
+    },
+    {
+      "language": "es",
+      "file": "images/contact-queue/es-upload-preview.png",
+      "original_capture": "images/contact-queue/originals/upload-preview.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Translate every English UI label and description into natural Spanish. Keep contact names sarthak, Sarthak U, personal1, queue2, queue1 unchanged. Keep filename contact-queue-demo.csv, phone numbers +12025550123 and +12025550124 and all numeric counts EXACTLY. Translate Demo follow-ups, Demo Contact One, Demo Contact Two naturally. Do not translate CSV column headers Name, Country code, Phone number as these are required literal template fields. Highlight the 2 valid · 0 invalid · 0 duplicates line using blue underline. Preserve existing cropping; do not invent any footer. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface."
+      ]
+    },
+    {
+      "language": "pt",
+      "file": "images/contact-queue/pt-upload-preview.png",
+      "original_capture": "images/contact-queue/originals/upload-preview.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Translate every English UI label and description into natural Brazilian Portuguese. Keep contact names sarthak, Sarthak U, personal1, queue2, queue1 unchanged. Keep filename contact-queue-demo.csv, phone numbers +12025550123 and +12025550124 and all numeric counts EXACTLY. Translate Demo follow-ups, Demo Contact One, Demo Contact Two naturally. Do not translate CSV column headers Name, Country code, Phone number as these are required literal template fields. Highlight the 2 valid · 0 invalid · 0 duplicates line using blue underline. Preserve existing cropping; do not invent any footer. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface."
+      ]
+    },
+    {
+      "language": "tr",
+      "file": "images/contact-queue/tr-upload-preview.png",
+      "original_capture": "images/contact-queue/originals/upload-preview.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Translate every English UI label and description into natural Turkish. Keep contact names sarthak, Sarthak U, personal1, queue2, queue1 unchanged. Keep filename contact-queue-demo.csv, phone numbers +12025550123 and +12025550124 and all numeric counts EXACTLY. Translate Demo follow-ups, Demo Contact One, Demo Contact Two naturally. Do not translate CSV column headers Name, Country code, Phone number as these are required literal template fields. Highlight the 2 valid · 0 invalid · 0 duplicates line using blue underline. Preserve existing cropping; do not invent any footer. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface.",
+        "Edit this Turkish help screenshot with these exact text-only corrections: Replace the first preview contact name \"Sarthak\" with \"Demo Kişi Bir\"; replace second \"Sarthak U\" with \"Demo Kişi İki\". Leave their phone numbers +12025550123 and +12025550124 EXACTLY. Replace the small instruction above preview with \"En fazla 10.000 satır. Excel: ilk çalışma sayfası, telefon numaraları metin biçiminde.\" Replace the country-code explanatory line with \"Name, Country code ve Phone number. Ülke kodu dosyadan alınır; örneğin 91 ve 9876541001.\" Keep all other text, layout, blue underline and existing crop exactly. Crisp HD, no new controls or filled highlights."
+      ]
+    },
+    {
+      "language": "en",
+      "file": "images/contact-queue/en-inbox-select.png",
+      "original_capture": "images/contact-queue/originals/inbox-select.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Keep all original English text exactly. Draw thin blue outline around selected checkbox and Calling queue button. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface."
+      ]
+    },
+    {
+      "language": "es",
+      "file": "images/contact-queue/es-inbox-select.png",
+      "original_capture": "images/contact-queue/originals/inbox-select.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Translate every English UI label and description into natural Spanish. Keep contact names sarthak, Sarthak U, personal1, queue2, queue1 unchanged. Keep filename contact-queue-demo.csv, phone numbers +12025550123 and +12025550124 and all numeric counts EXACTLY. Translate Demo follow-ups, Demo Contact One, Demo Contact Two naturally. Do not translate CSV column headers Name, Country code, Phone number as these are required literal template fields. Draw thin blue outline around selected checkbox and Calling queue button. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface.",
+        "Replace filter label \"Cesionario\" with \"Asignado a\". Keep all other text exactly."
+      ]
+    },
+    {
+      "language": "pt",
+      "file": "images/contact-queue/pt-inbox-select.png",
+      "original_capture": "images/contact-queue/originals/inbox-select.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Translate every English UI label and description into natural Brazilian Portuguese. Keep contact names sarthak, Sarthak U, personal1, queue2, queue1 unchanged. Keep filename contact-queue-demo.csv, phone numbers +12025550123 and +12025550124 and all numeric counts EXACTLY. Translate Demo follow-ups, Demo Contact One, Demo Contact Two naturally. Do not translate CSV column headers Name, Country code, Phone number as these are required literal template fields. Draw thin blue outline around selected checkbox and Calling queue button. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface.",
+        "Replace the first chat preview with exactly \"abacb *barra superior*\" and second with exactly \"cccc *barra superior*\". These are literal test messages, do not invent different messages."
+      ]
+    },
+    {
+      "language": "en",
+      "file": "images/contact-queue/en-inbox-existing.png",
+      "original_capture": "images/contact-queue/originals/inbox-existing.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Keep all original English text exactly. Draw thin blue outline around Add to existing queue and Add to queue button. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface."
+      ]
+    },
+    {
+      "language": "en",
+      "file": "images/contact-queue/en-inbox-new.png",
+      "original_capture": "images/contact-queue/originals/inbox-new.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Keep all original English text exactly. Draw thin blue outline around Create new queue and Create & add contacts button. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface."
+      ]
+    },
+    {
+      "language": "es",
+      "file": "images/contact-queue/es-inbox-new.png",
+      "original_capture": "images/contact-queue/originals/inbox-new.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Translate every English UI label and description into natural Spanish. Keep contact names sarthak, Sarthak U, personal1, queue2, queue1 unchanged. Keep filename contact-queue-demo.csv, phone numbers +12025550123 and +12025550124 and all numeric counts EXACTLY. Translate Demo follow-ups, Demo Contact One, Demo Contact Two naturally. Do not translate CSV column headers Name, Country code, Phone number as these are required literal template fields. Draw thin blue outline around Create new queue and Create & add contacts button. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface."
+      ]
+    },
+    {
+      "language": "es",
+      "file": "images/contact-queue/es-inbox-existing.png",
+      "original_capture": "images/contact-queue/originals/inbox-existing.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Translate every English UI label and description into natural Spanish. Keep contact names sarthak, Sarthak U, personal1, queue2, queue1 unchanged. Keep filename contact-queue-demo.csv, phone numbers +12025550123 and +12025550124 and all numeric counts EXACTLY. Translate Demo follow-ups, Demo Contact One, Demo Contact Two naturally. Do not translate CSV column headers Name, Country code, Phone number as these are required literal template fields. Draw thin blue outline around Add to existing queue and Add to queue button. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface."
+      ]
+    },
+    {
+      "language": "tr",
+      "file": "images/contact-queue/tr-inbox-new.png",
+      "original_capture": "images/contact-queue/originals/inbox-new.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Translate every English UI label and description into natural Turkish. Keep contact names sarthak, Sarthak U, personal1, queue2, queue1 unchanged. Keep filename contact-queue-demo.csv, phone numbers +12025550123 and +12025550124 and all numeric counts EXACTLY. Translate Demo follow-ups, Demo Contact One, Demo Contact Two naturally. Do not translate CSV column headers Name, Country code, Phone number as these are required literal template fields. Draw thin blue outline around Create new queue and Create & add contacts button. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface.",
+        "Text localization correction only, preserve screenshot layout and blue outlines. Use exactly these Turkish labels: heading \"Arama kuyruğuna ekle\"; left tab \"Mevcut kuyruğa ekle\"; right tab \"Yeni kuyruk oluştur\"; field label \"Kuyruk adı\"; visibility label \"Kuyruk görünürlüğü\"; helper \"Bu kuyruğu yalnızca siz görebilir ve kullanabilirsiniz.\"; bottom right button \"Oluştur ve kişileri ekle\". Preserve sarthak, selection count 1, 15/60, queue name and all other content exactly. No new controls, no filled annotation overlays."
+      ]
+    },
+    {
+      "language": "tr",
+      "file": "images/contact-queue/tr-inbox-select.png",
+      "original_capture": "images/contact-queue/originals/inbox-select.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Translate every English UI label and description into natural Turkish. Keep contact names sarthak, Sarthak U, personal1, queue2, queue1 unchanged. Keep filename contact-queue-demo.csv, phone numbers +12025550123 and +12025550124 and all numeric counts EXACTLY. Translate Demo follow-ups, Demo Contact One, Demo Contact Two naturally. Do not translate CSV column headers Name, Country code, Phone number as these are required literal template fields. Draw thin blue outline around selected checkbox and Calling queue button. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface."
+      ]
+    },
+    {
+      "language": "pt",
+      "file": "images/contact-queue/pt-inbox-new.png",
+      "original_capture": "images/contact-queue/originals/inbox-new.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Translate every English UI label and description into natural Brazilian Portuguese. Keep contact names sarthak, Sarthak U, personal1, queue2, queue1 unchanged. Keep filename contact-queue-demo.csv, phone numbers +12025550123 and +12025550124 and all numeric counts EXACTLY. Translate Demo follow-ups, Demo Contact One, Demo Contact Two naturally. Do not translate CSV column headers Name, Country code, Phone number as these are required literal template fields. Draw thin blue outline around Create new queue and Create & add contacts button. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface."
+      ]
+    },
+    {
+      "language": "pt",
+      "file": "images/contact-queue/pt-inbox-existing.png",
+      "original_capture": "images/contact-queue/originals/inbox-existing.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Translate every English UI label and description into natural Brazilian Portuguese. Keep contact names sarthak, Sarthak U, personal1, queue2, queue1 unchanged. Keep filename contact-queue-demo.csv, phone numbers +12025550123 and +12025550124 and all numeric counts EXACTLY. Translate Demo follow-ups, Demo Contact One, Demo Contact Two naturally. Do not translate CSV column headers Name, Country code, Phone number as these are required literal template fields. Draw thin blue outline around Add to existing queue and Add to queue button. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface."
+      ]
+    },
+    {
+      "language": "tr",
+      "file": "images/contact-queue/tr-inbox-existing.png",
+      "original_capture": "images/contact-queue/originals/inbox-existing.jpg",
+      "prompts": [
+        "Use case: text-localization. Edit target: attached real Eazybe screenshot. Produce a high-resolution help documentation screenshot, at least 1536px tall, sharp readable typography, retain original aspect ratio and layout. Translate every English UI label and description into natural Turkish. Keep contact names sarthak, Sarthak U, personal1, queue2, queue1 unchanged. Keep filename contact-queue-demo.csv, phone numbers +12025550123 and +12025550124 and all numeric counts EXACTLY. Translate Demo follow-ups, Demo Contact One, Demo Contact Two naturally. Do not translate CSV column headers Name, Country code, Phone number as these are required literal template fields. Draw thin blue outline around Add to existing queue and Add to queue button. Annotation color #2563eb, outline strokes only with transparent interior. Never use a filled highlight or hide any content. Remove mouse cursor. Preserve all UI controls and checked states, no invented controls, no new text, no changes to numbers, no decorative additions. This is a faithful annotated screenshot, not a redesigned interface.",
+        "Correct ONLY one sentence in this Turkish screenshot. Replace the sentence below the three queue rows, \"Bu kuyrukta henüz hiçbir kişi yok.\", with EXACTLY \"Seçtiğiniz kişilerden hiçbiri henüz bu kuyrukta değil.\" It means none of the selected contacts is in the queue; the queue itself already has 5 contacts. Preserve every other pixel and text, counts 5/4/8, selected radio state, blue outlines, layout and resolution. Do not invent any other changes."
+      ]
+    }
+  ]
+}

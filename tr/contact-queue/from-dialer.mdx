@@ -1,0 +1,48 @@
+---
+title: "Çeviriciden Kişi Ekleme"
+description: "Bir tablo dosyası yükleyerek kuyruk oluşturun veya mevcut kuyruğunuza kişi ekleyin."
+---
+
+Bir tablo dosyasıyla arama kuyruğu oluşturun. Kaydetmeden önce önizlemeden numaraları kontrol edip hataları düzeltebilirsiniz.
+
+<Note>Ekran görüntüleri bu rehber için çevrilmiştir. Uygulamanız İngilizceyse kontrolleri bulabilmeniz için metinde İngilizce adları da verilmiştir.</Note>
+
+<Steps>
+<Step title="Kuyruk oluştur penceresini açın">
+**Marketing → Dialer (Pazarlama → Çevirici)** bölümüne gidin. **Contact queues (Kişi kuyrukları)** altında **Create queue (Kuyruk oluştur)** düğmesine tıklayın.
+
+![Kuyruk oluştur penceresini açın](/images/contact-queue/tr-queue-list.png)
+</Step>
+<Step title="Kuyruğa ad verip dosyanızı seçin">
+**Queue name (Kuyruk adı)** alanını doldurun. **Queue visibility (Kuyruk görünürlüğü)** için kendi listenizde **Personal**, bir ekip için **Team shared**, tüm kuruluş için **Organization shared** seçin.
+
+**Sample CSV** veya **Sample XLSX** dosyasını indirin ve örnek satırları kendi kişilerinizle değiştirin. **Name**, **Country code** ve **Phone number** sütun başlıklarını koruyun. Ülke kodunu ayrı sütuna yazın; örneğin **2025550123** numarasının yanına **1** yazın. **Choose a contact file (Kişi dosyası seç)** düğmesine tıklayıp dosyanızı seçin.
+
+<Note>En fazla **5 MB** boyutunda ve **10.000 kişi satırı** içeren CSV, XLS veya XLSX kullanın. Excel dosyalarında kişileri ilk çalışma sayfasına koyun ve telefon hücrelerini metin olarak biçimlendirin. Uygulama diliniz farklı olsa da şablonun sütun başlıklarını İngilizce bırakın.</Note>
+
+![Kuyruğa ad verip dosyanızı seçin](/images/contact-queue/tr-create-queue.png)
+</Step>
+<Step title="Önizlemeyi kontrol edip kaydedin">
+Önizlemede **geçerli**, **geçersiz** ve **yinelenen** kişi sayıları ile eklenebilecek kişiler görünür. Geçersiz numaralar ve dosyada tekrarlanan numaralar atlanır. Ülke kodu veya numara yanlışsa dosyanızı düzeltip yeniden seçin.
+
+Pencerenin altındaki **Save queue (Kuyruğu kaydet)** düğmesine tıklayın; gerekirse aşağı kaydırın. Kaydetme onayından sonra kuyruğu **Contact queues** bölümünden açabilirsiniz.
+
+<Warning>Önizlemede iki hayali kişi kullanılmıştır. Gerçek aramalar için kendi kişi listenizi kullanın. Biçimi görmek için [demo CSV dosyasını indirebilirsiniz](/images/contact-queue/contact-queue-demo.csv).</Warning>
+
+![Önizlemeyi kontrol edip kaydedin](/images/contact-queue/tr-upload-preview.png)
+</Step>
+</Steps>
+
+## Mevcut kuyruğa daha fazla kişi ekleyin
+
+**Marketing → Dialer** bölümünden kuyruğu açıp **Upload contacts (Kişi yükle)** düğmesine tıklayın. Dosyayı seçin, önizlemeyi kontrol edin ve **Add contacts (Kişi ekle)** düğmesine tıklayın; düğmede eklenecek sayı da görünür. Yeni kişiler listenin sonuna eklenir. Kuyrukta bulunan numaralar atlanır; kuyruğun adı ve görünürlüğü değişmez.
+
+## Kişi ekleyemiyorsanız
+
+- **Geçerli kişi yok:** ülke kodlarını ve şablon başlıklarını kontrol edin.
+- **Dosya okunamıyor:** CSV veya XLSX olarak yeniden kaydedin ve varsa parola korumasını kaldırın.
+- **Kuyruk dolu:** 10.000 kişi sınırı kayıtlı kişileri de kapsar. Listenizi farklı kuyruklara bölün.
+- **Kaydedemiyorsunuz:** bir ad yazın, gerekiyorsa ekip seçin ve en az bir geçerli kişi yükleyin.
+- **Upload contacts görünmüyor:** kuyruk sahibinden veya yöneticiden yönetim izninizi kontrol etmesini isteyin.
+
+[Genel Bakış](/tr/contact-queue/overview)
