@@ -136,6 +136,15 @@
                       "en/voice-number/burst-calling"
                     ]
                   },
+                  {
+                    "group": "Contact Queue",
+                    "icon": "address-book",
+                    "pages": [
+                      "en/contact-queue/overview",
+                      "en/contact-queue/from-team-inbox",
+                      "en/contact-queue/from-dialer"
+                    ]
+                  },
                   "en/voice-number/hubspot-dialer",
                   "en/voice-number/phone-numbers",
                   "en/voice-number/business-verification",
@@ -143,15 +152,6 @@
                   "en/voice-number/call-analytics",
                   "en/voice-number/sms",
                   "en/voice-number/billing-subscription"
-                ]
-              },
-              {
-                "group": "Contact Queue",
-                "icon": "address-book",
-                "pages": [
-                  "en/contact-queue/overview",
-                  "en/contact-queue/from-team-inbox",
-                  "en/contact-queue/from-dialer"
                 ]
               },
               {
@@ -1018,6 +1018,15 @@
                       "es/voice-number/burst-calling"
                     ]
                   },
+                  {
+                    "group": "Cola de contactos",
+                    "icon": "address-book",
+                    "pages": [
+                      "es/contact-queue/overview",
+                      "es/contact-queue/from-team-inbox",
+                      "es/contact-queue/from-dialer"
+                    ]
+                  },
                   "es/voice-number/hubspot-dialer",
                   "es/voice-number/phone-numbers",
                   "es/voice-number/business-verification",
@@ -1025,15 +1034,6 @@
                   "es/voice-number/call-analytics",
                   "es/voice-number/sms",
                   "es/voice-number/billing-subscription"
-                ]
-              },
-              {
-                "group": "Cola de contactos",
-                "icon": "address-book",
-                "pages": [
-                  "es/contact-queue/overview",
-                  "es/contact-queue/from-team-inbox",
-                  "es/contact-queue/from-dialer"
                 ]
               },
               {
@@ -1834,6 +1834,15 @@
                       "pt/voice-number/burst-calling"
                     ]
                   },
+                  {
+                    "group": "Fila de contatos",
+                    "icon": "address-book",
+                    "pages": [
+                      "pt/contact-queue/overview",
+                      "pt/contact-queue/from-team-inbox",
+                      "pt/contact-queue/from-dialer"
+                    ]
+                  },
                   "pt/voice-number/hubspot-dialer",
                   "pt/voice-number/phone-numbers",
                   "pt/voice-number/business-verification",
@@ -1841,15 +1850,6 @@
                   "pt/voice-number/call-analytics",
                   "pt/voice-number/sms",
                   "pt/voice-number/billing-subscription"
-                ]
-              },
-              {
-                "group": "Fila de contatos",
-                "icon": "address-book",
-                "pages": [
-                  "pt/contact-queue/overview",
-                  "pt/contact-queue/from-team-inbox",
-                  "pt/contact-queue/from-dialer"
                 ]
               },
               {
@@ -2658,6 +2658,15 @@
                       "tr/voice-number/burst-calling"
                     ]
                   },
+                  {
+                    "group": "Kişi Kuyruğu",
+                    "icon": "address-book",
+                    "pages": [
+                      "tr/contact-queue/overview",
+                      "tr/contact-queue/from-team-inbox",
+                      "tr/contact-queue/from-dialer"
+                    ]
+                  },
                   "tr/voice-number/hubspot-dialer",
                   "tr/voice-number/phone-numbers",
                   "tr/voice-number/business-verification",
@@ -2665,15 +2674,6 @@
                   "tr/voice-number/call-analytics",
                   "tr/voice-number/sms",
                   "tr/voice-number/billing-subscription"
-                ]
-              },
-              {
-                "group": "Kişi Kuyruğu",
-                "icon": "address-book",
-                "pages": [
-                  "tr/contact-queue/overview",
-                  "tr/contact-queue/from-team-inbox",
-                  "tr/contact-queue/from-dialer"
                 ]
               },
               {
