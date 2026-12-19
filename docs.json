@@ -41,6 +41,22 @@
   ],
   "redirects": [
     {
+      "source": "/en/whatsapp-calls",
+      "destination": "/en/whatsapp-calls/overview"
+    },
+    {
+      "source": "/es/whatsapp-calls",
+      "destination": "/es/whatsapp-calls/overview"
+    },
+    {
+      "source": "/pt/whatsapp-calls",
+      "destination": "/pt/whatsapp-calls/overview"
+    },
+    {
+      "source": "/tr/whatsapp-calls",
+      "destination": "/tr/whatsapp-calls/overview"
+    },
+    {
       "source": "/es/voice-number",
       "destination": "/es/voice-number/overview"
     },
@@ -120,47 +136,6 @@
                   "en/team-inbox-hd/ai-features-en",
                   "en/team-inbox-hd/customer-details-and-hubspot-en",
                   "en/team-inbox-hd/troubleshooting-en"
-                ]
-              },
-              {
-                "group": "WhatsApp Call Recording & Transcription",
-                "icon": "microphone",
-                "pages": [
-                  "en/whatsapp-calls/overview",
-                  "en/whatsapp-calls/settings",
-                  "en/whatsapp-calls/record",
-                  "en/whatsapp-calls/review"
-                ]
-              },
-              {
-                "group": "Voice Number",
-                "icon": "phone",
-                "pages": [
-                  "en/voice-number/overview",
-                  {
-                    "group": "Call Dialer",
-                    "pages": [
-                      "en/voice-number/dialer",
-                      "en/voice-number/manual-dialer",
-                      "en/voice-number/auto-dialer",
-                      "en/voice-number/burst-calling"
-                    ]
-                  },
-                  {
-                    "group": "Contact Queue",
-                    "pages": [
-                      "en/contact-queue/overview",
-                      "en/contact-queue/from-team-inbox",
-                      "en/contact-queue/from-dialer"
-                    ]
-                  },
-                  "en/voice-number/hubspot-dialer",
-                  "en/voice-number/phone-numbers",
-                  "en/voice-number/business-verification",
-                  "en/voice-number/call-history",
-                  "en/voice-number/call-analytics",
-                  "en/voice-number/sms",
-                  "en/voice-number/billing-subscription"
                 ]
               },
               {
@@ -798,6 +773,52 @@
             ]
           },
           {
+            "tab": "Calling",
+            "groups": [
+              {
+                "group": "Voice Number",
+                "icon": "phone",
+                "pages": [
+                  "en/voice-number/overview",
+                  {
+                    "group": "Call Dialer",
+                    "pages": [
+                      "en/voice-number/dialer",
+                      "en/voice-number/manual-dialer",
+                      "en/voice-number/auto-dialer",
+                      "en/voice-number/burst-calling"
+                    ]
+                  },
+                  {
+                    "group": "Contact Queue",
+                    "pages": [
+                      "en/contact-queue/overview",
+                      "en/contact-queue/from-team-inbox",
+                      "en/contact-queue/from-dialer"
+                    ]
+                  },
+                  "en/voice-number/hubspot-dialer",
+                  "en/voice-number/phone-numbers",
+                  "en/voice-number/business-verification",
+                  "en/voice-number/call-history",
+                  "en/voice-number/call-analytics",
+                  "en/voice-number/sms",
+                  "en/voice-number/billing-subscription"
+                ]
+              },
+              {
+                "group": "WhatsApp Call Recording & Transcription",
+                "icon": "microphone",
+                "pages": [
+                  "en/whatsapp-calls/overview",
+                  "en/whatsapp-calls/settings",
+                  "en/whatsapp-calls/record",
+                  "en/whatsapp-calls/review"
+                ]
+              }
+            ]
+          },
+          {
             "tab": "API Reference",
             "groups": [
               {
@@ -1011,47 +1032,6 @@
                   "es/team-inbox-hd/team-inbox-hd-sp",
                   "es/team-inbox-hd/filters-in-team-inbox-sp",
                   "es/team-inbox-hd/delete-chats-and-messages-sp"
-                ]
-              },
-              {
-                "group": "Grabación y transcripción de llamadas de WhatsApp",
-                "icon": "microphone",
-                "pages": [
-                  "es/whatsapp-calls/overview",
-                  "es/whatsapp-calls/settings",
-                  "es/whatsapp-calls/record",
-                  "es/whatsapp-calls/review"
-                ]
-              },
-              {
-                "group": "Número de voz",
-                "icon": "phone",
-                "pages": [
-                  "es/voice-number/overview",
-                  {
-                    "group": "Marcador de llamadas",
-                    "pages": [
-                      "es/voice-number/dialer",
-                      "es/voice-number/manual-dialer",
-                      "es/voice-number/auto-dialer",
-                      "es/voice-number/burst-calling"
-                    ]
-                  },
-                  {
-                    "group": "Cola de contactos",
-                    "pages": [
-                      "es/contact-queue/overview",
-                      "es/contact-queue/from-team-inbox",
-                      "es/contact-queue/from-dialer"
-                    ]
-                  },
-                  "es/voice-number/hubspot-dialer",
-                  "es/voice-number/phone-numbers",
-                  "es/voice-number/business-verification",
-                  "es/voice-number/call-history",
-                  "es/voice-number/call-analytics",
-                  "es/voice-number/sms",
-                  "es/voice-number/billing-subscription"
                 ]
               },
               {
@@ -1640,6 +1620,52 @@
             ]
           },
           {
+            "tab": "Llamadas",
+            "groups": [
+              {
+                "group": "Número de voz",
+                "icon": "phone",
+                "pages": [
+                  "es/voice-number/overview",
+                  {
+                    "group": "Marcador de llamadas",
+                    "pages": [
+                      "es/voice-number/dialer",
+                      "es/voice-number/manual-dialer",
+                      "es/voice-number/auto-dialer",
+                      "es/voice-number/burst-calling"
+                    ]
+                  },
+                  {
+                    "group": "Cola de contactos",
+                    "pages": [
+                      "es/contact-queue/overview",
+                      "es/contact-queue/from-team-inbox",
+                      "es/contact-queue/from-dialer"
+                    ]
+                  },
+                  "es/voice-number/hubspot-dialer",
+                  "es/voice-number/phone-numbers",
+                  "es/voice-number/business-verification",
+                  "es/voice-number/call-history",
+                  "es/voice-number/call-analytics",
+                  "es/voice-number/sms",
+                  "es/voice-number/billing-subscription"
+                ]
+              },
+              {
+                "group": "Grabación y transcripción de llamadas de WhatsApp",
+                "icon": "microphone",
+                "pages": [
+                  "es/whatsapp-calls/overview",
+                  "es/whatsapp-calls/settings",
+                  "es/whatsapp-calls/record",
+                  "es/whatsapp-calls/review"
+                ]
+              }
+            ]
+          },
+          {
             "tab": "API Reference",
             "groups": [
               {
@@ -1836,47 +1862,6 @@
                   "pt/team-inbox-hd/team-inbox-hd-pt",
                   "pt/team-inbox-hd/filters-in-team-inbox-pt",
                   "pt/team-inbox-hd/delete-chats-and-messages-pt"
-                ]
-              },
-              {
-                "group": "Gravação e transcrição de chamadas do WhatsApp",
-                "icon": "microphone",
-                "pages": [
-                  "pt/whatsapp-calls/overview",
-                  "pt/whatsapp-calls/settings",
-                  "pt/whatsapp-calls/record",
-                  "pt/whatsapp-calls/review"
-                ]
-              },
-              {
-                "group": "Número de voz",
-                "icon": "phone",
-                "pages": [
-                  "pt/voice-number/overview",
-                  {
-                    "group": "Discador de chamadas",
-                    "pages": [
-                      "pt/voice-number/dialer",
-                      "pt/voice-number/manual-dialer",
-                      "pt/voice-number/auto-dialer",
-                      "pt/voice-number/burst-calling"
-                    ]
-                  },
-                  {
-                    "group": "Fila de contatos",
-                    "pages": [
-                      "pt/contact-queue/overview",
-                      "pt/contact-queue/from-team-inbox",
-                      "pt/contact-queue/from-dialer"
-                    ]
-                  },
-                  "pt/voice-number/hubspot-dialer",
-                  "pt/voice-number/phone-numbers",
-                  "pt/voice-number/business-verification",
-                  "pt/voice-number/call-history",
-                  "pt/voice-number/call-analytics",
-                  "pt/voice-number/sms",
-                  "pt/voice-number/billing-subscription"
                 ]
               },
               {
@@ -2470,6 +2455,52 @@
             ]
           },
           {
+            "tab": "Chamadas",
+            "groups": [
+              {
+                "group": "Número de voz",
+                "icon": "phone",
+                "pages": [
+                  "pt/voice-number/overview",
+                  {
+                    "group": "Discador de chamadas",
+                    "pages": [
+                      "pt/voice-number/dialer",
+                      "pt/voice-number/manual-dialer",
+                      "pt/voice-number/auto-dialer",
+                      "pt/voice-number/burst-calling"
+                    ]
+                  },
+                  {
+                    "group": "Fila de contatos",
+                    "pages": [
+                      "pt/contact-queue/overview",
+                      "pt/contact-queue/from-team-inbox",
+                      "pt/contact-queue/from-dialer"
+                    ]
+                  },
+                  "pt/voice-number/hubspot-dialer",
+                  "pt/voice-number/phone-numbers",
+                  "pt/voice-number/business-verification",
+                  "pt/voice-number/call-history",
+                  "pt/voice-number/call-analytics",
+                  "pt/voice-number/sms",
+                  "pt/voice-number/billing-subscription"
+                ]
+              },
+              {
+                "group": "Gravação e transcrição de chamadas do WhatsApp",
+                "icon": "microphone",
+                "pages": [
+                  "pt/whatsapp-calls/overview",
+                  "pt/whatsapp-calls/settings",
+                  "pt/whatsapp-calls/record",
+                  "pt/whatsapp-calls/review"
+                ]
+              }
+            ]
+          },
+          {
             "tab": "API Reference",
             "groups": [
               {
@@ -2669,47 +2700,6 @@
                   "tr/team-inbox-hd/team-inbox-hd-tr",
                   "tr/team-inbox-hd/filters-in-team-inbox-tr",
                   "tr/team-inbox-hd/delete-chats-and-messages-tr"
-                ]
-              },
-              {
-                "group": "WhatsApp arama kaydı ve transkripsiyon",
-                "icon": "microphone",
-                "pages": [
-                  "tr/whatsapp-calls/overview",
-                  "tr/whatsapp-calls/settings",
-                  "tr/whatsapp-calls/record",
-                  "tr/whatsapp-calls/review"
-                ]
-              },
-              {
-                "group": "Sesli Numara",
-                "icon": "phone",
-                "pages": [
-                  "tr/voice-number/overview",
-                  {
-                    "group": "Çağrı çevirici",
-                    "pages": [
-                      "tr/voice-number/dialer",
-                      "tr/voice-number/manual-dialer",
-                      "tr/voice-number/auto-dialer",
-                      "tr/voice-number/burst-calling"
-                    ]
-                  },
-                  {
-                    "group": "Kişi Kuyruğu",
-                    "pages": [
-                      "tr/contact-queue/overview",
-                      "tr/contact-queue/from-team-inbox",
-                      "tr/contact-queue/from-dialer"
-                    ]
-                  },
-                  "tr/voice-number/hubspot-dialer",
-                  "tr/voice-number/phone-numbers",
-                  "tr/voice-number/business-verification",
-                  "tr/voice-number/call-history",
-                  "tr/voice-number/call-analytics",
-                  "tr/voice-number/sms",
-                  "tr/voice-number/billing-subscription"
                 ]
               },
               {
@@ -3295,6 +3285,52 @@
                 "icon": "globe",
                 "pages": [
                   "tr/ai-agents/website-agent"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Aramalar",
+            "groups": [
+              {
+                "group": "Sesli Numara",
+                "icon": "phone",
+                "pages": [
+                  "tr/voice-number/overview",
+                  {
+                    "group": "Çağrı çevirici",
+                    "pages": [
+                      "tr/voice-number/dialer",
+                      "tr/voice-number/manual-dialer",
+                      "tr/voice-number/auto-dialer",
+                      "tr/voice-number/burst-calling"
+                    ]
+                  },
+                  {
+                    "group": "Kişi Kuyruğu",
+                    "pages": [
+                      "tr/contact-queue/overview",
+                      "tr/contact-queue/from-team-inbox",
+                      "tr/contact-queue/from-dialer"
+                    ]
+                  },
+                  "tr/voice-number/hubspot-dialer",
+                  "tr/voice-number/phone-numbers",
+                  "tr/voice-number/business-verification",
+                  "tr/voice-number/call-history",
+                  "tr/voice-number/call-analytics",
+                  "tr/voice-number/sms",
+                  "tr/voice-number/billing-subscription"
+                ]
+              },
+              {
+                "group": "WhatsApp arama kaydı ve transkripsiyon",
+                "icon": "microphone",
+                "pages": [
+                  "tr/whatsapp-calls/overview",
+                  "tr/whatsapp-calls/settings",
+                  "tr/whatsapp-calls/record",
+                  "tr/whatsapp-calls/review"
                 ]
               }
             ]
